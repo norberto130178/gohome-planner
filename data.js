@@ -99,7 +99,8 @@ window.stopPopupContent = function (stopName, timeText, lang, intercityLabel, ci
 };
 
 // Helyi buszok amik Csererdőt érintik (hazaút + iskolába tervező)
-const HOME_BUS_IDS = ["3", "8", "8Y", "28"];
+// 13: 2026-12-től Csererdőig közlekedik; 16: hétvégén 2026-11 óta Csererdőig
+const HOME_BUS_IDS = ["3", "8", "8Y", "13", "16", "28"];
 
 function _haversineM(lat1, lon1, lat2, lon2) {
   const R = 6371000;
@@ -255,16 +256,26 @@ window.BUS_UTILS = {
 const _GTFS_CITY_STOP = {
   "Veszprém, autóbusz-állomás":     "Veszprém autóbusz-állomás",
   "Veszprém, Komakút tér":          "Komakút tér / Pannon Egyetem",
-  "Veszprém, Színház":              "Petőfi Színház",
+  // Belvárosi építkezés (2026-11-től): a helyközi a Megyeház téren, a helyiekkel közös
+  // ideiglenes megállóban áll meg (ld. intercity-data.js citySpId SP2185); vége után vissza:
+  // "Petőfi Színház"
+  "Veszprém, Színház":              "Megyeház tér (Petőfi Színház)",
   "Veszprém, Jutasi úti lakótelep": "Jutasi úti lakótelep",
   "Veszprém, vasútállomás":         "Veszprém vasútállomás",
+};
+
+// Hazaúton (planRoutes) gyalog elérhető további városi megállónevek az átszálláshoz;
+// csak a walk-graph-ban szereplő úttal (helyközi citySpId -> helyi peron) használjuk.
+// A 3-as és a 13-as Csererdő felé a régi Petőfi Színház (SP1630) peronnál áll meg.
+const _GTFS_CITY_STOP_WALK = {
+  "Veszprém, Színház": ["Petőfi Színház"],
 };
 
 // GTFS stop rövid megjelenítési neve (kártyán)
 const _TRANSFER_SHORT = {
   "Veszprém, autóbusz-állomás": "Autóbusz-áll.",
   "Veszprém, Komakút tér":      "Komakút tér",
-  "Veszprém, Színház":          "Petőfi Színház",
+  "Veszprém, Színház":          "Megyeház tér",
 };
 
 function _dayTypeCat(dayType) {
@@ -579,13 +590,15 @@ window.planRoutes = function planRoutes({
         if (!icVeszpStop.name.startsWith('Veszprém,')) continue;
         const cityStopName = _GTFS_CITY_STOP[icVeszpStop.name];
         if (!cityStopName) continue;
+        // Gyaloglással elérhető további városi megállónevek (ld. _GTFS_CITY_STOP_WALK)
+        const cityStopNames = [cityStopName, ...(_GTFS_CITY_STOP_WALK[icVeszpStop.name] || [])];
 
         const icArriveAtVeszp = trip.deps[vi];
         if (icArriveAtVeszp == null) continue;
 
         for (const bus of busPool) {
           if (bus.stops[0]?.name === "Csererdő") continue;
-          if (!U.busVisits(bus, cityStopName)) continue;
+          if (!cityStopNames.some(n => U.busVisits(bus, n))) continue;
           if (!U.busVisits(bus, targetStop)) continue;
           // Ha a megállónév TÖBBSZÖR szerepel ugyanezen a buszon (pl. "Petőfi Színház" a
           // 42-esnél, "Veszprém autóbusz-állomás" a 12-esnél, két külön fizikai ponton),
@@ -594,7 +607,10 @@ window.planRoutes = function planRoutes({
           // egyező előfordulást kell előnyben részesíteni, különben rossz felszállási időt
           // és/vagy téves (hiányzó vagy felesleges) gyaloglás-jelzést számolnánk.
           const transferCandidates = bus.stops.filter(s => s.name === cityStopName);
-          const busStopAtTransfer = transferCandidates.find(s => s.spId === icVeszpStop.citySpId) || transferCandidates[0];
+          // A fő név híján a gyalogos alternatíva -- csak ha a walk-graph ismeri az utat
+          const walkCandidates = bus.stops.filter(s => s.name !== cityStopName && cityStopNames.includes(s.name)
+            && (walkGraph[icVeszpStop.citySpId] || []).some(n => n.spId === s.spId));
+          const busStopAtTransfer = transferCandidates.find(s => s.spId === icVeszpStop.citySpId) || transferCandidates[0] || walkCandidates[0];
           const transferOffset = busStopAtTransfer?.offset ?? null;
           if (transferOffset === null) continue;
           // Ld. a fenti indoklást: a targetStop (otthoni megálló) neve is szerepelhet
@@ -649,7 +665,7 @@ window.planRoutes = function planRoutes({
                 // gyaloglás UTÁN). Ha ennek a névnek (pl. "Veszprém autóbusz-állomás")
                 // több beállója/platformja van, ez teszi lehetővé a pontosítást a kártyán.
                 helykoziArriveSpId: icVeszpStop.spId || null,
-                transferLocalStop: cityStopName,
+                transferLocalStop: busStopAtTransfer?.name || cityStopName,
                 transferLocalSpId: busStopAtTransfer?.spId || null,
                 transferLat: icVeszpStop.lat,
                 transferLon: icVeszpStop.lon,

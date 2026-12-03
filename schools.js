@@ -49,12 +49,13 @@ window.SCHOOLS = [
         "buses": [
           "1",
           "10",
-          "12",
           "13",
           "15",
           "15A",
           "16",
           "18",
+          "18A",
+          "1A",
           "2",
           "20",
           "22",
@@ -79,9 +80,10 @@ window.SCHOOLS = [
         "buses": [
           "1",
           "10",
-          "12",
           "13",
           "18",
+          "18A",
+          "1A",
           "2",
           "20",
           "22",
@@ -182,6 +184,7 @@ window.SCHOOLS = [
         "buses": [
           "1",
           "10",
+          "1A",
           "2"
         ],
         "lat": 47.103854,
@@ -469,6 +472,7 @@ window.SCHOOLS = [
         "name": "Vértanú utca",
         "dist": 108,
         "buses": [
+          "1",
           "10",
           "13",
           "18",
@@ -483,14 +487,15 @@ window.SCHOOLS = [
       },
       {
         "name": "Dózsa György tér",
-        "dist": 161,
+        "dist": 182,
         "buses": [
+          "1",
           "10",
-          "12",
           "13",
           "15",
           "15A",
           "18",
+          "18A",
           "25",
           "3",
           "42",
@@ -498,8 +503,8 @@ window.SCHOOLS = [
           "5",
           "8Y"
         ],
-        "lat": 47.10179,
-        "lon": 17.897306
+        "lat": 47.101507,
+        "lon": 17.898602
       },
       {
         "name": "Tüzér utca",
@@ -516,6 +521,7 @@ window.SCHOOLS = [
         "name": "Avar utca",
         "dist": 347,
         "buses": [
+          "1",
           "10",
           "13",
           "18",
@@ -580,6 +586,7 @@ window.SCHOOLS = [
           "15",
           "15A",
           "16",
+          "1A",
           "2",
           "25",
           "28",
@@ -601,8 +608,8 @@ window.SCHOOLS = [
         "name": "Ranolder János tér",
         "dist": 226,
         "buses": [
+          "1",
           "10",
-          "13",
           "42",
           "43"
         ],
@@ -623,10 +630,10 @@ window.SCHOOLS = [
         "name": "Virág Benedek utca",
         "dist": 260,
         "buses": [
+          "1",
           "10",
-          "12",
-          "13",
-          "18"
+          "18",
+          "18A"
         ],
         "lat": 47.093033,
         "lon": 17.907105
@@ -635,10 +642,11 @@ window.SCHOOLS = [
         "name": "Megyeház tér (Petőfi Színház)",
         "dist": 262,
         "buses": [
-          "1",
+          "13",
           "15",
           "15A",
           "16",
+          "1A",
           "2",
           "28",
           "3",
@@ -687,10 +695,10 @@ window.SCHOOLS = [
         "name": "Jókai utca / Ruttner-ház",
         "dist": 376,
         "buses": [
+          "1",
           "10",
-          "12",
-          "13",
           "18",
+          "18A",
           "42",
           "43"
         ],
@@ -840,8 +848,8 @@ window.SCHOOLS = [
         "name": "Ranolder János tér",
         "dist": 82,
         "buses": [
+          "1",
           "10",
-          "13",
           "42",
           "43"
         ],
@@ -852,10 +860,10 @@ window.SCHOOLS = [
         "name": "Virág Benedek utca",
         "dist": 105,
         "buses": [
+          "1",
           "10",
-          "12",
-          "13",
-          "18"
+          "18",
+          "18A"
         ],
         "lat": 47.093033,
         "lon": 17.907105
@@ -870,6 +878,7 @@ window.SCHOOLS = [
           "15",
           "15A",
           "16",
+          "1A",
           "2",
           "25",
           "28",
@@ -891,10 +900,11 @@ window.SCHOOLS = [
         "name": "Megyeház tér (Petőfi Színház)",
         "dist": 244,
         "buses": [
-          "1",
+          "13",
           "15",
           "15A",
           "16",
+          "1A",
           "2",
           "28",
           "3",
@@ -914,10 +924,10 @@ window.SCHOOLS = [
         "name": "Jókai utca / Ruttner-ház",
         "dist": 257,
         "buses": [
+          "1",
           "10",
-          "12",
-          "13",
           "18",
+          "18A",
           "42",
           "43"
         ],
@@ -949,9 +959,10 @@ window.SCHOOLS = [
         "buses": [
           "1",
           "10",
-          "12",
           "13",
           "18",
+          "18A",
+          "1A",
           "2",
           "20",
           "22",
@@ -973,10 +984,10 @@ window.SCHOOLS = [
         "name": "Virág Benedek utca",
         "dist": 286,
         "buses": [
+          "1",
           "10",
-          "12",
-          "13",
-          "18"
+          "18",
+          "18A"
         ],
         "lat": 47.093033,
         "lon": 17.907105
@@ -985,8 +996,8 @@ window.SCHOOLS = [
         "name": "Csutorás utca",
         "dist": 299,
         "buses": [
-          "12",
-          "18"
+          "18",
+          "18A"
         ],
         "lat": 47.097677,
         "lon": 17.909212
@@ -995,8 +1006,8 @@ window.SCHOOLS = [
         "name": "Ranolder János tér",
         "dist": 363,
         "buses": [
+          "1",
           "10",
-          "13",
           "42",
           "43"
         ],
@@ -1009,12 +1020,13 @@ window.SCHOOLS = [
         "buses": [
           "1",
           "10",
-          "12",
           "13",
           "15",
           "15A",
           "16",
           "18",
+          "18A",
+          "1A",
           "2",
           "20",
           "22",
@@ -1037,10 +1049,10 @@ window.SCHOOLS = [
         "name": "Jókai utca / Ruttner-ház",
         "dist": 399,
         "buses": [
+          "1",
           "10",
-          "12",
-          "13",
           "18",
+          "18A",
           "42",
           "43"
         ],
@@ -1132,6 +1144,7 @@ window.SCHOOLS = [
           "1",
           "10",
           "13",
+          "1A",
           "2",
           "3",
           "4",
@@ -1294,6 +1307,7 @@ window.SCHOOLS = [
         "buses": [
           "1",
           "10",
+          "1A",
           "2"
         ],
         "lat": 47.103854,
@@ -1319,6 +1333,7 @@ window.SCHOOLS = [
         "buses": [
           "1",
           "10",
+          "1A",
           "2"
         ],
         "lat": 47.107521,
@@ -1361,6 +1376,7 @@ window.SCHOOLS = [
           "15",
           "15A",
           "16",
+          "1A",
           "2",
           "25",
           "28",
@@ -1392,10 +1408,11 @@ window.SCHOOLS = [
         "name": "Megyeház tér (Petőfi Színház)",
         "dist": 239,
         "buses": [
-          "1",
+          "13",
           "15",
           "15A",
           "16",
+          "1A",
           "2",
           "28",
           "3",
@@ -1415,8 +1432,8 @@ window.SCHOOLS = [
         "name": "Ranolder János tér",
         "dist": 274,
         "buses": [
+          "1",
           "10",
-          "13",
           "42",
           "43"
         ],
@@ -1427,10 +1444,10 @@ window.SCHOOLS = [
         "name": "Virág Benedek utca",
         "dist": 283,
         "buses": [
+          "1",
           "10",
-          "12",
-          "13",
-          "18"
+          "18",
+          "18A"
         ],
         "lat": 47.093033,
         "lon": 17.907105

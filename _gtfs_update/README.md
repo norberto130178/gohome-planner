@@ -20,8 +20,14 @@ MenetBrand-tükör a praktikusabb út.
 2. `01-date-profile.js` — a helyi feed naponkénti trip-számából empirikusan
    megtalálja, mikor vált a "tanítási időszak" (workday) a "nyári szünet"
    (schoolholiday) menetrendre. **Ezt minden frissítéskor újra kell futtatni**,
-   a `03-extract-veszprem.js`-ben lévő `WORKDAY_CUTOFF` konstans be van égetve
-   az adott GTFS-snapshothoz. **Figyelem**: a helyi feed nem mindig fedi le a
+   és a `lib/calendar.js`-ben át kell írni a `WORKDAY_CUTOFF`-ot (a tanítási
+   időszak utolsó napja) és a `SPECIAL_DATES`-t (saját különmenetrendű napok,
+   pl. szenteste, karácsony -- az ezeken futó szolgáltatások "special"
+   kategóriába kerülnek, és kimaradnak, különben a "_VV" azonosítójuk miatt a
+   rendes hétvégibe keverednének). Ezt használja a 03-as és a 19-es script is.
+   A 2026-12-es feed (20261201–20261230): 12-18-ig tanítási időszak, 12-21–23
+   téli szünet, 12-24/25/26 külön menetrend, 12-28–30 szombati menetrend
+   (ezt az app nem tudja, nincs dátum szerinti naptípus). **Figyelem**: a helyi feed nem mindig fedi le a
    teljes évet — a 2026-11-es feed csak 20261101–20261213 közt érvényes, és
    nincs benne tanszüneti időszak. Ilyenkor a `WORKDAY_CUTOFF`-ot a feed végére
    kell állítani (különben MINDEN hétköznapi trip "schoolholiday" lesz), és a
@@ -160,6 +166,67 @@ folyamat volt, könnyű volt elfelejteni.
   eltérés. **Az ellenőrzés "régi eltérés" sorait ne tedd félre** — ezek
   mind valódi hibák voltak.
 
+- `18-patch-network-2026-12.js` — kézi, egyszeri patch (NEM idempotens, a v3.58-as
+  `city-data.js`-re): a 2026-12-es feed hálózati változásai. 1-es Dózsavároson át
+  (hétvégén nem jár), új 1A a régi 1-es útvonalon, 13-as Kádártai úti forduló ↔
+  Csererdő (hétvégén csak a Hotelig, vasárnap → `variantOf`-blokk), 12 → 18A
+  (érkezés az SP1858-as beállóra), `variantOf`-blokkok az 5-ös Tüzér utcai és a
+  20-as Sepsiszentgyörgy utcai meneteihez. Az új megállólisták a GTFS
+  leggyakoribb megállósorából és menetidejéből készülnek.
+
+- `19-apply-city-departures.js` — **az indulási idők újragenerálása** a városi
+  GTFS-ből, MINDEN irány-blokkra (`--write` nélkül csak riport). A megállólistákhoz
+  nem nyúl. Minden GTFS-menet ahhoz az app-blokkhoz kerül, amelyikkel a legtöbb
+  közös peronja van — így kerülnek a változat-menetek a `variantOf`-blokkjukba. A
+  változatlan időpontok megtartják a jegyzetüket, az új, jegyzetet igénylő
+  időpontokat kilistázza (a 18-as Valeo-betérés és a 8-as Valeo-kihagyás
+  jegyzete szabály alapú). A napfüggő változatokat (ugyanaz a menet egyes
+  napokon pár perccel eltolva, pl. 1-es 6:48/6:53) összevonja: a több napon
+  érvényes marad, kivéve ha a `PDF_PREFER` mást ír elő. **A hivatalos PDF-menetrend
+  (vbusz.hu, a megállókban kirakott) a mérvadó** (user, 2026-12-02): a GTFS pár
+  napon régi időpontokat is tartalmaz. Frissítéskor a napfüggő párokat vesd össze a
+  PDF-fel (képként mentett PDF, oldalanként kell renderelni). Futtatás után: `17`, `14`, `15`, `build-walk-graph.js`, és a
+  `schools.js` érintett iskolái. 2026-12-01-én ezzel készült a teljes frissítés
+  (a v3.58-as adatból `18` + `21` + `19` tartalmilag ugyanazt adja).
+
+- `21-apply-board-offsets.js` — **a megállónkénti menetidők (offset) a PDF-táblák
+  szerint** (a 19 ELŐTT kell futtatni). A user követelménye (2026-12-03): az app
+  ugyanazt mutassa, mint a megállói tábla, ott pedig megállónként egyetlen, fix
+  menetidő van (a PDF fejlécének "átlagos menetidő" sora). Forrás:
+  `board-offsets-2026-12.txt` (kézzel átírva a PDF-ből, minden új PDF-nél frissíteni
+  kell). A GTFS menetideje napszakfüggő, se a leggyakoribb, se a legrövidebb értéke
+  nem egyezik mindenhol a PDF-fel, ezért NEM a GTFS-ből számoljuk. Ahol nincs PDF-sor
+  (23U, 24, 8A visszafelé), ott a GTFS legrövidebb menetideje. Ismert apróság: a 4-es
+  decemberi vasútállomási lapján néhány indulás (pl. 21:10, hétvégén 5:05) nem fér a
+  fix menetidőbe; az app ott Jutaspuszta + 8 percet mutat.
+  **Megjegyzés**: a `04-diff-veszprem.js` nem ismeri a `variantOf`-blokkokat
+  (minden blokkot a teljes GTFS-irány összes menetével vet össze), ezért a
+  változat-blokkoknál és a fő blokkjuknál pár "eltérést" mutat — ez várható.
+
+- `20-generate-home-shapes.js` — a `home-shapes.js` (a HazaÚt-kártyák helyközi
+  útvonal-vonalai a térképen) újragenerálása a helyközi GTFS `shapes.txt`-jéből
+  (az app helyközi vonalainak minden menetéhez tartozó shape). **Minden helyközi
+  feed-frissítéskor futtasd**, utána a `build-walk-graph.js`-t is. Előtte a fájl a
+  2026-06-os (v2.4) állapotban maradt, ezért a térkép a 7361-est még az Iskola
+  utcán felfelé rajzolta az ottani egyirányúsítás után is. 2026-12-01-én: helyközi
+  feed 20261201–20270301, a Nemesvámos-i időpontokban egyetlen változás: a 7363-as
+  19:40-es (nyári) tanszüneti menete megszűnt.
+
+  **ELTÉRÉS A GTFS-TŐL (belvárosi építkezés, 2026-11-től ~1 évig):** a helyközi
+  GTFS a Veszprém felé tartó meneteket még a régi "Veszprém, Színház" megállóhoz
+  (hkir_558558_2) vezeti, hurokkal: Megyeház tér → balra a Színházhoz → le az Iskola
+  utcán → vissza. A valóságban (user, 2026-12-01; a Volán saját térképe is így
+  rajzolja) a busz a Megyeház téren jobbra fordul, és a helyiekkel közös ideiglenes
+  "Megyeház tér (Petőfi Színház)" (SP2185) megállóban áll meg. Kézi felülírások:
+  - `20-generate-home-shapes.js` `CUT_LOOPS`: kivágja a hurkot a shape-ekből;
+  - `intercity-data.js`: a 6 haza irányú "Veszprém, Színház" megálló koordinátája
+    47.091208, 17.907847, `citySpId` VBUSZ_SP2185 (a 09-es script a `stops`-ot
+    nem bántja, így megmarad);
+  - `data.js`: `_GTFS_CITY_STOP` → "Megyeház tér (Petőfi Színház)", plusz
+    `_GTFS_CITY_STOP_WALK` (a 3-as/13-as a Petőfi Színház SP1630-nál, 189 m gyalog).
+  Ha a Volán GTFS követi a terelést vagy vége az építkezésnek: mindhármat vissza
+  (régi érték: 47.09187, 17.9061, VBUSZ_SP1670, "Petőfi Színház").
+
 ## Amit tudni kell / ne ess bele ugyanabba a hibába
 
 - **Ne az "első GTFS-sor" legyen az időpont-referencia egy irányhoz** — előfordul,
@@ -173,9 +240,12 @@ folyamat volt, könnyű volt elfelejteni.
   a GTFS szerinti spId-kkel, `variantOf: "<fő irány direction-je>"` mezővel —
   a menetrend-ablak ezt a fő irány oszlopába sorolja (jegyzettel), a tervező
   pedig külön buszként, a saját megállólistájával számol. Példa: a 2-es hajnali
-  menete (hétköznap 5:04, hétvégén 5:25) az Endrődi Sándor lakótelep SP1859-es
+  menete (2026-12 óta minden nap 5:25) az Endrődi Sándor lakótelep SP1859-es
   peronjáról, Harmat utca nélkül (2026-11-04). A diff-scriptek ezt a blokkot
-  is külön irányként látják.
+  is külön irányként látják. **Ökölszabály**: ha egy menet a vonal közepén
+  indul vagy ér véget (pl. 13 hétvégén csak a Hotelig), az `variantOf`-blokk;
+  ha a teljes útvonalat bejárja, csak egy plusz megállóval betér vagy egyet
+  kihagy (pl. 18-as Valeo-betérés), az jegyzet (`{ t, n }`) a fő blokkban.
   Ha egy ilyen eltérés **100%-ban konzisztens** az összes trip-en, az valós
   hiányzó megálló, nem hiba a diffben — ha csak **egy kisebbség**-nél (kb.
   <20%) jelenik meg, az általában legit rövidített/alternatív útvonalváltozat,
@@ -210,9 +280,11 @@ folyamat volt, könnyű volt elfelejteni.
 ## Mi NEM automatikus még
 
 - A `city-data.js` (helyi buszok) frissítése **kézi jóváhagyást igényel** —
-  a diff riportot át kell nézni, és a `04-diff-veszprem.js` kimenete alapján
-  kézzel kell szerkeszteni a fájlt. Ez szándékos (a kézi átnézés fogta meg a
-  Harmat utca-hiányt és egy saját anchor-hibát is).
+  a diff riportot át kell nézni. Az indulási időket 2026-12 óta a
+  `19-apply-city-departures.js` írja (a riportját előbb át kell nézni), az
+  útvonal-változásokat (megállólisták) viszont továbbra is kézi patch-script
+  kezeli. Ez szándékos (a kézi átnézés fogta meg a Harmat utca-hiányt és egy
+  saját anchor-hibát is).
 - Az `intercity-data.js` **`stops` listája** (melyik fizikai megállókon halad
   át egy-egy route/dir) **szintén kézi kurálás**, a `09-regenerate-intercity.js`
   ezt SOSEM módosítja (csak a `trips`/idő adatokat generálja újra a meglévő

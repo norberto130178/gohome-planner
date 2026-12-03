@@ -11,10 +11,13 @@ window.WALK_GRAPH_NODES = {
   "VBUSZ_SP1826": "Veszprém autóbusz-állomás",
   "VBUSZ_SP1660": "Hotel",
   "VBUSZ_SP1630": "Petőfi Színház",
-  "VBUSZ_SP1736": "Harmat utca",
-  "VBUSZ_SP1734": "Völgyhíd tér",
-  "VBUSZ_SP1626": "Pápai út 25.",
-  "VBUSZ_SP1883": "Pápai úti forduló (körforgalom)",
+  "VBUSZ_SP1774": "Ranolder János tér",
+  "VBUSZ_SP1775": "Jókai utca / Ruttner-ház",
+  "VBUSZ_SP1779": "Patak tér (Veszprém Zoo)",
+  "VBUSZ_SP1727": "Dózsa György tér",
+  "VBUSZ_SP1639": "Vértanú utca",
+  "VBUSZ_SP1723": "Avar utca",
+  "VBUSZ_SP1892": "Juhar utca",
   "VBUSZ_SP1880": "Pápai út / Henger utca",
   "VBUSZ_SP1865": "BALLUFF / JOST",
   "VBUSZ_SP1874": "Valeo",
@@ -22,11 +25,13 @@ window.WALK_GRAPH_NODES = {
   "VBUSZ_SP1871": "Valeo",
   "VBUSZ_SP1864": "BALLUFF / JOST",
   "VBUSZ_SP1666": "Pápai út / Henger utca",
-  "VBUSZ_SP1884": "Pápai úti forduló (körforgalom)",
+  "VBUSZ_SP1784": "Dózsavárosi temető",
+  "VBUSZ_SP1729": "Tizenháromváros tér",
   "VBUSZ_SP1650": "Pápai út 25.",
   "VBUSZ_SP1735": "Völgyhíd tér",
-  "VBUSZ_SP1737": "Harmat utca",
-  "VBUSZ_SP2185": "Megyeház tér (Petőfi Színház)",
+  "VBUSZ_SP1780": "Patak tér (Veszprém Zoo)",
+  "VBUSZ_SP1782": "Jókai utca / Ruttner-ház",
+  "VBUSZ_SP1781": "Virág Benedek utca",
   "VBUSZ_SP1661": "Hotel",
   "VBUSZ_SP1694": "Veszprém autóbusz-állomás",
   "VBUSZ_SP1696": "Petőfi Sándor utca",
@@ -35,6 +40,13 @@ window.WALK_GRAPH_NODES = {
   "VBUSZ_SP1701": "Laktanya",
   "VBUSZ_SP1746": "Aulich Lajos utca",
   "VBUSZ_SP1860": "Veszprém vasútállomás",
+  "VBUSZ_SP1736": "Harmat utca",
+  "VBUSZ_SP1734": "Völgyhíd tér",
+  "VBUSZ_SP1626": "Pápai út 25.",
+  "VBUSZ_SP1883": "Pápai úti forduló (körforgalom)",
+  "VBUSZ_SP1884": "Pápai úti forduló (körforgalom)",
+  "VBUSZ_SP1737": "Harmat utca",
+  "VBUSZ_SP2185": "Megyeház tér (Petőfi Színház)",
   "VBUSZ_SP1856": "Veszprém vasútállomás",
   "VBUSZ_SP1711": "Láhner György utca",
   "VBUSZ_SP1709": "Aulich utca, garázstelep",
@@ -58,8 +70,6 @@ window.WALK_GRAPH_NODES = {
   "VBUSZ_SP1698": "Petőfi Sándor utca",
   "VBUSZ_SP1728": "Tizenháromváros tér",
   "VBUSZ_SP1725": "Dózsa György tér",
-  "VBUSZ_SP1639": "Vértanú utca",
-  "VBUSZ_SP1723": "Avar utca",
   "VBUSZ_SP1722": "Ipar utca",
   "VBUSZ_SP1720": "Fórum",
   "VBUSZ_SP1628": "Házgyár",
@@ -72,7 +82,6 @@ window.WALK_GRAPH_NODES = {
   "VBUSZ_SP1724": "Avar utca",
   "VBUSZ_SP1655": "Vértanú utca",
   "VBUSZ_SP1726": "Dózsa György tér",
-  "VBUSZ_SP1729": "Tizenháromváros tér",
   "VBUSZ_SP1739": "Pipacs utca",
   "VBUSZ_SP1879": "Akácfa utca",
   "VBUSZ_SP1741": "Őrház utca",
@@ -158,20 +167,11 @@ window.WALK_GRAPH_NODES = {
   "VBUSZ_SP1643": "Házgyári út / Henger utca",
   "VBUSZ_SP1842": "AUMOVIO",
   "VBUSZ_SP1802": "Fecske utca",
-  "VBUSZ_SP1774": "Ranolder János tér",
-  "VBUSZ_SP1775": "Jókai utca / Ruttner-ház",
-  "VBUSZ_SP1779": "Patak tér (Veszprém Zoo)",
-  "VBUSZ_SP1727": "Dózsa György tér",
-  "VBUSZ_SP1892": "Juhar utca",
-  "VBUSZ_SP1784": "Dózsavárosi temető",
-  "VBUSZ_SP1780": "Patak tér (Veszprém Zoo)",
-  "VBUSZ_SP1782": "Jókai utca / Ruttner-ház",
-  "VBUSZ_SP1781": "Virág Benedek utca",
   "VBUSZ_SP1863": "Vámosi úti forduló",
   "VBUSZ_SP1778": "Csutorás utca",
   "VBUSZ_SP1777": "Pajta utca / Kabóca Bábszínház",
   "VBUSZ_SP1776": "Pajta utca / Aranyoskút utca",
-  "VBUSZ_SP1693": "Veszprém autóbusz-állomás",
+  "VBUSZ_SP1858": "Veszprém autóbusz-állomás",
   "VBUSZ_SP1715": "Jutaspusztai elágazás",
   "VBUSZ_SP1634": "Komfort",
   "VBUSZ_SP1617": "Agroker",
@@ -186,6 +186,7 @@ window.WALK_GRAPH_NODES = {
   "VBUSZ_SP1900": "Csatárhegy, Lejtős út",
   "VBUSZ_SP1677": "Csatárhegyi elágazás",
   "VBUSZ_SP1893": "Juhar utca",
+  "VBUSZ_SP1693": "Veszprém autóbusz-állomás",
   "VBUSZ_SP1623": "Almádi út",
   "VBUSZ_SP1631": "Tirat-Carmel utca",
   "VBUSZ_SP1744": "Sepsiszentgyörgy utca",
@@ -220,7 +221,6 @@ window.WALK_GRAPH_NODES = {
   "VBUSZ_SP1847": "Kádárta, bejárati út",
   "VBUSZ_SP1641": "Büntetés-végrehajtási Intézet",
   "VBUSZ_SP1647": "82-es út, bevásárlóközpont",
-  "VBUSZ_SP1858": "Veszprém autóbusz-állomás",
   "VBUSZ_SP1885": "Veszprémi Sportuszoda",
   "VBUSZ_SP1896": "Gyulafirátót, Hajmáskéri út",
   "VBUSZ_SP1897": "Szegfű utca",
@@ -2683,6 +2683,12 @@ window.WALK_GRAPH = {
       "walkMin": 5
     },
     {
+      "spId": "VOLAN_hkir_558558_2",
+      "name": "Veszprém, Színház",
+      "distM": 362,
+      "walkMin": 5
+    },
+    {
       "spId": "VBUSZ_SP1694",
       "name": "Veszprém autóbusz-állomás",
       "distM": 365,
@@ -2743,12 +2749,6 @@ window.WALK_GRAPH = {
       "walkMin": 6
     },
     {
-      "spId": "VOLAN_hkir_558558_2",
-      "name": "Veszprém, Színház",
-      "distM": 478,
-      "walkMin": 6
-    },
-    {
       "spId": "VOLAN_hkir_558516_1",
       "name": "Veszprém, Komakút tér",
       "distM": 481,
@@ -2771,6 +2771,110 @@ window.WALK_GRAPH = {
       "name": "Veszprém, Komakút tér",
       "distM": 488,
       "walkMin": 7
+    }
+  ],
+  "VBUSZ_SP1781": [
+    {
+      "spId": "VBUSZ_SP1774",
+      "name": "Ranolder János tér",
+      "distM": 151,
+      "walkMin": 2
+    },
+    {
+      "spId": "VBUSZ_SP1630",
+      "name": "Petőfi Színház",
+      "distM": 190,
+      "walkMin": 3
+    },
+    {
+      "spId": "VBUSZ_SP2185",
+      "name": "Megyeház tér (Petőfi Színház)",
+      "distM": 211,
+      "walkMin": 3
+    },
+    {
+      "spId": "VOLAN_hkir_558558_2",
+      "name": "Veszprém, Színház",
+      "distM": 211,
+      "walkMin": 3
+    },
+    {
+      "spId": "VBUSZ_SP1775",
+      "name": "Jókai utca / Ruttner-ház",
+      "distM": 303,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1621",
+      "name": "Komakút tér / Pannon Egyetem",
+      "distM": 370,
+      "walkMin": 5
+    },
+    {
+      "spId": "VOLAN_hkir_558516_1",
+      "name": "Veszprém, Komakút tér",
+      "distM": 372,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1660",
+      "name": "Hotel",
+      "distM": 410,
+      "walkMin": 6
+    },
+    {
+      "spId": "VOLAN_hkir_558516_2",
+      "name": "Veszprém, Komakút tér",
+      "distM": 410,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1668",
+      "name": "Komakút tér / Pannon Egyetem",
+      "distM": 416,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1661",
+      "name": "Hotel",
+      "distM": 420,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1895",
+      "name": "Hotel",
+      "distM": 431,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1754",
+      "name": "Pázmándi utca",
+      "distM": 445,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1782",
+      "name": "Jókai utca / Ruttner-ház",
+      "distM": 448,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1826",
+      "name": "Veszprém autóbusz-állomás",
+      "distM": 460,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1629",
+      "name": "Kórház",
+      "distM": 460,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1645",
+      "name": "Kórház",
+      "distM": 469,
+      "walkMin": 6
     }
   ],
   "VBUSZ_SP1661": [
@@ -2837,6 +2941,12 @@ window.WALK_GRAPH = {
     {
       "spId": "VBUSZ_SP2185",
       "name": "Megyeház tér (Petőfi Színház)",
+      "distM": 366,
+      "walkMin": 5
+    },
+    {
+      "spId": "VOLAN_hkir_558558_2",
+      "name": "Veszprém, Színház",
       "distM": 366,
       "walkMin": 5
     },
@@ -2915,12 +3025,6 @@ window.WALK_GRAPH = {
     {
       "spId": "VBUSZ_SP1668",
       "name": "Komakút tér / Pannon Egyetem",
-      "distM": 485,
-      "walkMin": 7
-    },
-    {
-      "spId": "VOLAN_hkir_558558_2",
-      "name": "Veszprém, Színház",
       "distM": 485,
       "walkMin": 7
     },
@@ -3561,6 +3665,12 @@ window.WALK_GRAPH = {
       "walkMin": 4
     },
     {
+      "spId": "VOLAN_hkir_558558_2",
+      "name": "Veszprém, Színház",
+      "distM": 301,
+      "walkMin": 4
+    },
+    {
       "spId": "VBUSZ_SP1668",
       "name": "Komakút tér / Pannon Egyetem",
       "distM": 313,
@@ -3595,12 +3705,6 @@ window.WALK_GRAPH = {
       "name": "Kabay János utca",
       "distM": 398,
       "walkMin": 5
-    },
-    {
-      "spId": "VOLAN_hkir_558558_2",
-      "name": "Veszprém, Színház",
-      "distM": 452,
-      "walkMin": 6
     },
     {
       "spId": "VBUSZ_SP1781",
@@ -3671,6 +3775,12 @@ window.WALK_GRAPH = {
       "walkMin": 4
     },
     {
+      "spId": "VOLAN_hkir_558558_2",
+      "name": "Veszprém, Színház",
+      "distM": 313,
+      "walkMin": 4
+    },
+    {
       "spId": "VBUSZ_SP1760",
       "name": "Radnóti Miklós tér",
       "distM": 321,
@@ -3705,12 +3815,6 @@ window.WALK_GRAPH = {
       "name": "Kabay János utca",
       "distM": 384,
       "walkMin": 5
-    },
-    {
-      "spId": "VOLAN_hkir_558558_2",
-      "name": "Veszprém, Színház",
-      "distM": 463,
-      "walkMin": 6
     },
     {
       "spId": "VBUSZ_SP1781",
@@ -3787,6 +3891,12 @@ window.WALK_GRAPH = {
       "walkMin": 5
     },
     {
+      "spId": "VOLAN_hkir_558558_2",
+      "name": "Veszprém, Színház",
+      "distM": 395,
+      "walkMin": 5
+    },
+    {
       "spId": "VBUSZ_SP1668",
       "name": "Komakút tér / Pannon Egyetem",
       "distM": 428,
@@ -3838,220 +3948,6 @@ window.WALK_GRAPH = {
       "spId": "VBUSZ_SP1693",
       "name": "Veszprém autóbusz-állomás",
       "distM": 483,
-      "walkMin": 7
-    }
-  ],
-  "VBUSZ_SP1781": [
-    {
-      "spId": "VOLAN_hkir_558558_2",
-      "name": "Veszprém, Színház",
-      "distM": 150,
-      "walkMin": 2
-    },
-    {
-      "spId": "VBUSZ_SP1774",
-      "name": "Ranolder János tér",
-      "distM": 151,
-      "walkMin": 2
-    },
-    {
-      "spId": "VBUSZ_SP1630",
-      "name": "Petőfi Színház",
-      "distM": 190,
-      "walkMin": 3
-    },
-    {
-      "spId": "VBUSZ_SP2185",
-      "name": "Megyeház tér (Petőfi Színház)",
-      "distM": 211,
-      "walkMin": 3
-    },
-    {
-      "spId": "VBUSZ_SP1775",
-      "name": "Jókai utca / Ruttner-ház",
-      "distM": 303,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1621",
-      "name": "Komakút tér / Pannon Egyetem",
-      "distM": 370,
-      "walkMin": 5
-    },
-    {
-      "spId": "VOLAN_hkir_558516_1",
-      "name": "Veszprém, Komakút tér",
-      "distM": 372,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1660",
-      "name": "Hotel",
-      "distM": 410,
-      "walkMin": 6
-    },
-    {
-      "spId": "VOLAN_hkir_558516_2",
-      "name": "Veszprém, Komakút tér",
-      "distM": 410,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1668",
-      "name": "Komakút tér / Pannon Egyetem",
-      "distM": 416,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1661",
-      "name": "Hotel",
-      "distM": 420,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1895",
-      "name": "Hotel",
-      "distM": 431,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1754",
-      "name": "Pázmándi utca",
-      "distM": 445,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1782",
-      "name": "Jókai utca / Ruttner-ház",
-      "distM": 448,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1826",
-      "name": "Veszprém autóbusz-állomás",
-      "distM": 460,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1629",
-      "name": "Kórház",
-      "distM": 460,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1645",
-      "name": "Kórház",
-      "distM": 469,
-      "walkMin": 6
-    }
-  ],
-  "VBUSZ_SP1693": [
-    {
-      "spId": "VBUSZ_SP1858",
-      "name": "Veszprém autóbusz-állomás",
-      "distM": 6,
-      "walkMin": 1
-    },
-    {
-      "spId": "VOLAN_hkir_558455_99",
-      "name": "Veszprém, autóbusz-állomás",
-      "distM": 44,
-      "walkMin": 1
-    },
-    {
-      "spId": "VBUSZ_SP1694",
-      "name": "Veszprém autóbusz-állomás",
-      "distM": 74,
-      "walkMin": 1
-    },
-    {
-      "spId": "VBUSZ_SP1826",
-      "name": "Veszprém autóbusz-állomás",
-      "distM": 75,
-      "walkMin": 1
-    },
-    {
-      "spId": "VOLAN_hkir_558455_16",
-      "name": "Veszprém, autóbusz-állomás",
-      "distM": 75,
-      "walkMin": 1
-    },
-    {
-      "spId": "VOLAN_hkir_558455_9",
-      "name": "Veszprém, autóbusz-állomás",
-      "distM": 84,
-      "walkMin": 2
-    },
-    {
-      "spId": "VOLAN_hkir_558455_10",
-      "name": "Veszprém, autóbusz-állomás",
-      "distM": 90,
-      "walkMin": 2
-    },
-    {
-      "spId": "VBUSZ_SP1683",
-      "name": "Veszprém autóbusz-állomás",
-      "distM": 96,
-      "walkMin": 2
-    },
-    {
-      "spId": "VBUSZ_SP1730",
-      "name": "Rózsa utca",
-      "distM": 227,
-      "walkMin": 3
-    },
-    {
-      "spId": "VBUSZ_SP1731",
-      "name": "Rózsa utca",
-      "distM": 284,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1895",
-      "name": "Hotel",
-      "distM": 301,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1660",
-      "name": "Hotel",
-      "distM": 308,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1661",
-      "name": "Hotel",
-      "distM": 314,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1773",
-      "name": "Diófa utca",
-      "distM": 314,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1800",
-      "name": "Kabay János utca",
-      "distM": 360,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1778",
-      "name": "Csutorás utca",
-      "distM": 460,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1875",
-      "name": "Vörösmarty Mihály tér",
-      "distM": 483,
-      "walkMin": 7
-    },
-    {
-      "spId": "VBUSZ_SP1696",
-      "name": "Petőfi Sándor utca",
-      "distM": 485,
       "walkMin": 7
     }
   ],
@@ -4165,6 +4061,116 @@ window.WALK_GRAPH = {
       "walkMin": 7
     }
   ],
+  "VBUSZ_SP1693": [
+    {
+      "spId": "VBUSZ_SP1858",
+      "name": "Veszprém autóbusz-állomás",
+      "distM": 6,
+      "walkMin": 1
+    },
+    {
+      "spId": "VOLAN_hkir_558455_99",
+      "name": "Veszprém, autóbusz-állomás",
+      "distM": 44,
+      "walkMin": 1
+    },
+    {
+      "spId": "VBUSZ_SP1694",
+      "name": "Veszprém autóbusz-állomás",
+      "distM": 74,
+      "walkMin": 1
+    },
+    {
+      "spId": "VBUSZ_SP1826",
+      "name": "Veszprém autóbusz-állomás",
+      "distM": 75,
+      "walkMin": 1
+    },
+    {
+      "spId": "VOLAN_hkir_558455_16",
+      "name": "Veszprém, autóbusz-állomás",
+      "distM": 75,
+      "walkMin": 1
+    },
+    {
+      "spId": "VOLAN_hkir_558455_9",
+      "name": "Veszprém, autóbusz-állomás",
+      "distM": 84,
+      "walkMin": 2
+    },
+    {
+      "spId": "VOLAN_hkir_558455_10",
+      "name": "Veszprém, autóbusz-állomás",
+      "distM": 90,
+      "walkMin": 2
+    },
+    {
+      "spId": "VBUSZ_SP1683",
+      "name": "Veszprém autóbusz-állomás",
+      "distM": 96,
+      "walkMin": 2
+    },
+    {
+      "spId": "VBUSZ_SP1730",
+      "name": "Rózsa utca",
+      "distM": 227,
+      "walkMin": 3
+    },
+    {
+      "spId": "VBUSZ_SP1731",
+      "name": "Rózsa utca",
+      "distM": 284,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1895",
+      "name": "Hotel",
+      "distM": 301,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1660",
+      "name": "Hotel",
+      "distM": 308,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1661",
+      "name": "Hotel",
+      "distM": 314,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1773",
+      "name": "Diófa utca",
+      "distM": 314,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1800",
+      "name": "Kabay János utca",
+      "distM": 360,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1778",
+      "name": "Csutorás utca",
+      "distM": 460,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1875",
+      "name": "Vörösmarty Mihály tér",
+      "distM": 483,
+      "walkMin": 7
+    },
+    {
+      "spId": "VBUSZ_SP1696",
+      "name": "Petőfi Sándor utca",
+      "distM": 485,
+      "walkMin": 7
+    }
+  ],
   "VBUSZ_SP1895": [
     {
       "spId": "VBUSZ_SP1661",
@@ -4251,6 +4257,12 @@ window.WALK_GRAPH = {
       "walkMin": 5
     },
     {
+      "spId": "VOLAN_hkir_558558_2",
+      "name": "Veszprém, Színház",
+      "distM": 383,
+      "walkMin": 5
+    },
+    {
       "spId": "VOLAN_hkir_558455_9",
       "name": "Veszprém, autóbusz-állomás",
       "distM": 386,
@@ -4295,12 +4307,6 @@ window.WALK_GRAPH = {
     {
       "spId": "VOLAN_hkir_558516_1",
       "name": "Veszprém, Komakút tér",
-      "distM": 499,
-      "walkMin": 7
-    },
-    {
-      "spId": "VOLAN_hkir_558558_2",
-      "name": "Veszprém, Színház",
       "distM": 499,
       "walkMin": 7
     },
@@ -4529,8 +4535,8 @@ window.WALK_GRAPH = {
     {
       "spId": "VOLAN_hkir_558558_2",
       "name": "Veszprém, Színház",
-      "distM": 151,
-      "walkMin": 2
+      "distM": 0,
+      "walkMin": 0
     },
     {
       "spId": "VBUSZ_SP1621",
@@ -4649,15 +4655,15 @@ window.WALK_GRAPH = {
       "walkMin": 3
     },
     {
+      "spId": "VOLAN_hkir_558558_2",
+      "name": "Veszprém, Színház",
+      "distM": 212,
+      "walkMin": 3
+    },
+    {
       "spId": "VBUSZ_SP1754",
       "name": "Pázmándi utca",
       "distM": 254,
-      "walkMin": 4
-    },
-    {
-      "spId": "VOLAN_hkir_558558_2",
-      "name": "Veszprém, Színház",
-      "distM": 307,
       "walkMin": 4
     },
     {
@@ -4753,16 +4759,16 @@ window.WALK_GRAPH = {
       "walkMin": 3
     },
     {
+      "spId": "VOLAN_hkir_558558_2",
+      "name": "Veszprém, Színház",
+      "distM": 174,
+      "walkMin": 3
+    },
+    {
       "spId": "VBUSZ_SP1754",
       "name": "Pázmándi utca",
       "distM": 223,
       "walkMin": 3
-    },
-    {
-      "spId": "VOLAN_hkir_558558_2",
-      "name": "Veszprém, Színház",
-      "distM": 255,
-      "walkMin": 4
     },
     {
       "spId": "VBUSZ_SP1630",
@@ -4931,16 +4937,16 @@ window.WALK_GRAPH = {
       "walkMin": 3
     },
     {
+      "spId": "VOLAN_hkir_558558_2",
+      "name": "Veszprém, Színház",
+      "distM": 175,
+      "walkMin": 3
+    },
+    {
       "spId": "VBUSZ_SP1754",
       "name": "Pázmándi utca",
       "distM": 225,
       "walkMin": 3
-    },
-    {
-      "spId": "VOLAN_hkir_558558_2",
-      "name": "Veszprém, Színház",
-      "distM": 257,
-      "walkMin": 4
     },
     {
       "spId": "VBUSZ_SP1630",
@@ -5053,15 +5059,15 @@ window.WALK_GRAPH = {
       "walkMin": 3
     },
     {
+      "spId": "VOLAN_hkir_558558_2",
+      "name": "Veszprém, Színház",
+      "distM": 208,
+      "walkMin": 3
+    },
+    {
       "spId": "VBUSZ_SP1754",
       "name": "Pázmándi utca",
       "distM": 246,
-      "walkMin": 4
-    },
-    {
-      "spId": "VOLAN_hkir_558558_2",
-      "name": "Veszprém, Színház",
-      "distM": 299,
       "walkMin": 4
     },
     {
@@ -5139,112 +5145,112 @@ window.WALK_GRAPH = {
   ],
   "VOLAN_hkir_558558_2": [
     {
-      "spId": "VBUSZ_SP1630",
-      "name": "Petőfi Színház",
-      "distM": 49,
-      "walkMin": 1
-    },
-    {
-      "spId": "VBUSZ_SP1781",
-      "name": "Virág Benedek utca",
-      "distM": 150,
-      "walkMin": 2
-    },
-    {
       "spId": "VBUSZ_SP2185",
       "name": "Megyeház tér (Petőfi Színház)",
-      "distM": 151,
-      "walkMin": 2
-    },
-    {
-      "spId": "VBUSZ_SP1774",
-      "name": "Ranolder János tér",
-      "distM": 195,
-      "walkMin": 3
+      "distM": 0,
+      "walkMin": 0
     },
     {
       "spId": "VBUSZ_SP1621",
       "name": "Komakút tér / Pannon Egyetem",
-      "distM": 255,
-      "walkMin": 4
+      "distM": 174,
+      "walkMin": 3
     },
     {
       "spId": "VOLAN_hkir_558516_1",
       "name": "Veszprém, Komakút tér",
-      "distM": 257,
-      "walkMin": 4
+      "distM": 175,
+      "walkMin": 3
     },
     {
-      "spId": "VBUSZ_SP1754",
-      "name": "Pázmándi utca",
-      "distM": 295,
-      "walkMin": 4
+      "spId": "VBUSZ_SP1630",
+      "name": "Petőfi Színház",
+      "distM": 189,
+      "walkMin": 3
     },
     {
       "spId": "VOLAN_hkir_558516_2",
       "name": "Veszprém, Komakút tér",
-      "distM": 299,
-      "walkMin": 4
+      "distM": 208,
+      "walkMin": 3
+    },
+    {
+      "spId": "VBUSZ_SP1781",
+      "name": "Virág Benedek utca",
+      "distM": 211,
+      "walkMin": 3
     },
     {
       "spId": "VBUSZ_SP1668",
       "name": "Komakút tér / Pannon Egyetem",
-      "distM": 307,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1775",
-      "name": "Jókai utca / Ruttner-ház",
-      "distM": 369,
-      "walkMin": 5
+      "distM": 212,
+      "walkMin": 3
     },
     {
       "spId": "VBUSZ_SP1629",
       "name": "Kórház",
-      "distM": 452,
-      "walkMin": 6
+      "distM": 301,
+      "walkMin": 4
     },
     {
       "spId": "VBUSZ_SP1645",
       "name": "Kórház",
-      "distM": 463,
-      "walkMin": 6
+      "distM": 313,
+      "walkMin": 4
     },
     {
-      "spId": "VBUSZ_SP1753",
-      "name": "Kiskőrösi utca",
-      "distM": 464,
-      "walkMin": 6
+      "spId": "VBUSZ_SP1774",
+      "name": "Ranolder János tér",
+      "distM": 324,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1754",
+      "name": "Pázmándi utca",
+      "distM": 329,
+      "walkMin": 5
     },
     {
       "spId": "VBUSZ_SP1660",
       "name": "Hotel",
-      "distM": 478,
-      "walkMin": 6
+      "distM": 362,
+      "walkMin": 5
     },
     {
       "spId": "VBUSZ_SP1661",
       "name": "Hotel",
-      "distM": 485,
-      "walkMin": 7
+      "distM": 366,
+      "walkMin": 5
     },
     {
       "spId": "VBUSZ_SP1895",
       "name": "Hotel",
-      "distM": 499,
+      "distM": 383,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1875",
+      "name": "Vörösmarty Mihály tér",
+      "distM": 395,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1775",
+      "name": "Jókai utca / Ruttner-ház",
+      "distM": 497,
       "walkMin": 7
     }
   ],
   "VBUSZ_SP1630": [
     {
-      "spId": "VOLAN_hkir_558558_2",
-      "name": "Veszprém, Színház",
-      "distM": 49,
-      "walkMin": 1
-    },
-    {
       "spId": "VBUSZ_SP2185",
       "name": "Megyeház tér (Petőfi Színház)",
+      "distM": 189,
+      "walkMin": 3
+    },
+    {
+      "spId": "VOLAN_hkir_558558_2",
+      "name": "Veszprém, Színház",
       "distM": 189,
       "walkMin": 3
     },
@@ -5315,154 +5321,6 @@ window.WALK_GRAPH = {
       "walkMin": 7
     }
   ],
-  "VBUSZ_SP1753": [
-    {
-      "spId": "VBUSZ_SP1752",
-      "name": "Endrődi Sándor utca",
-      "distM": 245,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1754",
-      "name": "Pázmándi utca",
-      "distM": 277,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1767",
-      "name": "Szegfű utca",
-      "distM": 288,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1897",
-      "name": "Szegfű utca",
-      "distM": 302,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1768",
-      "name": "Szegfű utca",
-      "distM": 303,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1630",
-      "name": "Petőfi Színház",
-      "distM": 415,
-      "walkMin": 6
-    },
-    {
-      "spId": "VOLAN_hkir_558558_2",
-      "name": "Veszprém, Színház",
-      "distM": 464,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1621",
-      "name": "Komakút tér / Pannon Egyetem",
-      "distM": 496,
-      "walkMin": 7
-    },
-    {
-      "spId": "VOLAN_hkir_558516_1",
-      "name": "Veszprém, Komakút tér",
-      "distM": 498,
-      "walkMin": 7
-    },
-    {
-      "spId": "VOLAN_hkir_558503_2",
-      "name": "Veszprém, József Attila utca",
-      "distM": 498,
-      "walkMin": 7
-    }
-  ],
-  "VBUSZ_SP1754": [
-    {
-      "spId": "VBUSZ_SP1621",
-      "name": "Komakút tér / Pannon Egyetem",
-      "distM": 223,
-      "walkMin": 3
-    },
-    {
-      "spId": "VOLAN_hkir_558516_1",
-      "name": "Veszprém, Komakút tér",
-      "distM": 225,
-      "walkMin": 3
-    },
-    {
-      "spId": "VOLAN_hkir_558516_2",
-      "name": "Veszprém, Komakút tér",
-      "distM": 246,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1668",
-      "name": "Komakút tér / Pannon Egyetem",
-      "distM": 254,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1630",
-      "name": "Petőfi Színház",
-      "distM": 262,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1753",
-      "name": "Kiskőrösi utca",
-      "distM": 277,
-      "walkMin": 4
-    },
-    {
-      "spId": "VOLAN_hkir_558558_2",
-      "name": "Veszprém, Színház",
-      "distM": 295,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1897",
-      "name": "Szegfű utca",
-      "distM": 302,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1768",
-      "name": "Szegfű utca",
-      "distM": 314,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP2185",
-      "name": "Megyeház tér (Petőfi Színház)",
-      "distM": 329,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1767",
-      "name": "Szegfű utca",
-      "distM": 345,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1781",
-      "name": "Virág Benedek utca",
-      "distM": 445,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1774",
-      "name": "Ranolder János tér",
-      "distM": 450,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1758",
-      "name": "Egyetem utca / ActiCity",
-      "distM": 483,
-      "walkMin": 7
-    }
-  ],
   "VBUSZ_SP1774": [
     {
       "spId": "VBUSZ_SP1781",
@@ -5474,12 +5332,6 @@ window.WALK_GRAPH = {
       "spId": "VBUSZ_SP1775",
       "name": "Jókai utca / Ruttner-ház",
       "distM": 175,
-      "walkMin": 3
-    },
-    {
-      "spId": "VOLAN_hkir_558558_2",
-      "name": "Veszprém, Színház",
-      "distM": 195,
       "walkMin": 3
     },
     {
@@ -5497,6 +5349,12 @@ window.WALK_GRAPH = {
     {
       "spId": "VBUSZ_SP2185",
       "name": "Megyeház tér (Petőfi Színház)",
+      "distM": 324,
+      "walkMin": 5
+    },
+    {
+      "spId": "VOLAN_hkir_558558_2",
+      "name": "Veszprém, Színház",
       "distM": 324,
       "walkMin": 5
     },
@@ -5599,12 +5457,6 @@ window.WALK_GRAPH = {
       "walkMin": 5
     },
     {
-      "spId": "VOLAN_hkir_558558_2",
-      "name": "Veszprém, Színház",
-      "distM": 369,
-      "walkMin": 5
-    },
-    {
       "spId": "VBUSZ_SP1778",
       "name": "Csutorás utca",
       "distM": 483,
@@ -5613,6 +5465,12 @@ window.WALK_GRAPH = {
     {
       "spId": "VBUSZ_SP2185",
       "name": "Megyeház tér (Petőfi Színház)",
+      "distM": 497,
+      "walkMin": 7
+    },
+    {
+      "spId": "VOLAN_hkir_558558_2",
+      "name": "Veszprém, Színház",
       "distM": 497,
       "walkMin": 7
     }
@@ -5682,6 +5540,148 @@ window.WALK_GRAPH = {
       "spId": "VBUSZ_SP1630",
       "name": "Petőfi Színház",
       "distM": 493,
+      "walkMin": 7
+    }
+  ],
+  "VBUSZ_SP1753": [
+    {
+      "spId": "VBUSZ_SP1752",
+      "name": "Endrődi Sándor utca",
+      "distM": 245,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1754",
+      "name": "Pázmándi utca",
+      "distM": 277,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1767",
+      "name": "Szegfű utca",
+      "distM": 288,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1897",
+      "name": "Szegfű utca",
+      "distM": 302,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1768",
+      "name": "Szegfű utca",
+      "distM": 303,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1630",
+      "name": "Petőfi Színház",
+      "distM": 415,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1621",
+      "name": "Komakút tér / Pannon Egyetem",
+      "distM": 496,
+      "walkMin": 7
+    },
+    {
+      "spId": "VOLAN_hkir_558516_1",
+      "name": "Veszprém, Komakút tér",
+      "distM": 498,
+      "walkMin": 7
+    },
+    {
+      "spId": "VOLAN_hkir_558503_2",
+      "name": "Veszprém, József Attila utca",
+      "distM": 498,
+      "walkMin": 7
+    }
+  ],
+  "VBUSZ_SP1754": [
+    {
+      "spId": "VBUSZ_SP1621",
+      "name": "Komakút tér / Pannon Egyetem",
+      "distM": 223,
+      "walkMin": 3
+    },
+    {
+      "spId": "VOLAN_hkir_558516_1",
+      "name": "Veszprém, Komakút tér",
+      "distM": 225,
+      "walkMin": 3
+    },
+    {
+      "spId": "VOLAN_hkir_558516_2",
+      "name": "Veszprém, Komakút tér",
+      "distM": 246,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1668",
+      "name": "Komakút tér / Pannon Egyetem",
+      "distM": 254,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1630",
+      "name": "Petőfi Színház",
+      "distM": 262,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1753",
+      "name": "Kiskőrösi utca",
+      "distM": 277,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1897",
+      "name": "Szegfű utca",
+      "distM": 302,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1768",
+      "name": "Szegfű utca",
+      "distM": 314,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP2185",
+      "name": "Megyeház tér (Petőfi Színház)",
+      "distM": 329,
+      "walkMin": 5
+    },
+    {
+      "spId": "VOLAN_hkir_558558_2",
+      "name": "Veszprém, Színház",
+      "distM": 329,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1767",
+      "name": "Szegfű utca",
+      "distM": 345,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1781",
+      "name": "Virág Benedek utca",
+      "distM": 445,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1774",
+      "name": "Ranolder János tér",
+      "distM": 450,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1758",
+      "name": "Egyetem utca / ActiCity",
+      "distM": 483,
       "walkMin": 7
     }
   ],
@@ -5797,142 +5797,42 @@ window.WALK_GRAPH = {
       "walkMin": 6
     }
   ],
-  "VBUSZ_SP1751": [
+  "VBUSZ_SP1777": [
     {
-      "spId": "VBUSZ_SP1859",
-      "name": "Endrődi Sándor lakótelep",
-      "distM": 10,
-      "walkMin": 1
-    },
-    {
-      "spId": "VBUSZ_SP1737",
-      "name": "Harmat utca",
-      "distM": 211,
-      "walkMin": 3
-    },
-    {
-      "spId": "VBUSZ_SP1736",
-      "name": "Harmat utca",
-      "distM": 222,
-      "walkMin": 3
-    },
-    {
-      "spId": "VBUSZ_SP1752",
-      "name": "Endrődi Sándor utca",
-      "distM": 398,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1780",
-      "name": "Patak tér (Veszprém Zoo)",
-      "distM": 414,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1779",
-      "name": "Patak tér (Veszprém Zoo)",
-      "distM": 424,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1782",
-      "name": "Jókai utca / Ruttner-ház",
-      "distM": 462,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1735",
-      "name": "Völgyhíd tér",
-      "distM": 479,
-      "walkMin": 6
-    }
-  ],
-  "VBUSZ_SP1752": [
-    {
-      "spId": "VBUSZ_SP1753",
-      "name": "Kiskőrösi utca",
-      "distM": 245,
+      "spId": "VBUSZ_SP1778",
+      "name": "Csutorás utca",
+      "distM": 277,
       "walkMin": 4
     },
     {
-      "spId": "VBUSZ_SP1859",
-      "name": "Endrődi Sándor lakótelep",
-      "distM": 389,
-      "walkMin": 5
+      "spId": "VBUSZ_SP1782",
+      "name": "Jókai utca / Ruttner-ház",
+      "distM": 288,
+      "walkMin": 4
     },
     {
-      "spId": "VBUSZ_SP1737",
-      "name": "Harmat utca",
-      "distM": 394,
-      "walkMin": 5
+      "spId": "VBUSZ_SP1775",
+      "name": "Jókai utca / Ruttner-ház",
+      "distM": 300,
+      "walkMin": 4
     },
     {
-      "spId": "VBUSZ_SP1751",
-      "name": "Endrődi Sándor lakótelep",
-      "distM": 398,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1736",
-      "name": "Harmat utca",
-      "distM": 405,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1767",
-      "name": "Szegfű utca",
-      "distM": 481,
-      "walkMin": 7
-    }
-  ],
-  "VBUSZ_SP1859": [
-    {
-      "spId": "VBUSZ_SP1751",
-      "name": "Endrődi Sándor lakótelep",
-      "distM": 10,
-      "walkMin": 1
-    },
-    {
-      "spId": "VBUSZ_SP1737",
-      "name": "Harmat utca",
-      "distM": 206,
-      "walkMin": 3
-    },
-    {
-      "spId": "VBUSZ_SP1736",
-      "name": "Harmat utca",
-      "distM": 217,
-      "walkMin": 3
-    },
-    {
-      "spId": "VBUSZ_SP1752",
-      "name": "Endrődi Sándor utca",
-      "distM": 389,
+      "spId": "VBUSZ_SP1779",
+      "name": "Patak tér (Veszprém Zoo)",
+      "distM": 336,
       "walkMin": 5
     },
     {
       "spId": "VBUSZ_SP1780",
       "name": "Patak tér (Veszprém Zoo)",
-      "distM": 416,
-      "walkMin": 6
+      "distM": 350,
+      "walkMin": 5
     },
     {
-      "spId": "VBUSZ_SP1779",
-      "name": "Patak tér (Veszprém Zoo)",
-      "distM": 426,
+      "spId": "VBUSZ_SP1774",
+      "name": "Ranolder János tér",
+      "distM": 443,
       "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1782",
-      "name": "Jókai utca / Ruttner-ház",
-      "distM": 460,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1735",
-      "name": "Völgyhíd tér",
-      "distM": 489,
-      "walkMin": 7
     }
   ],
   "VBUSZ_SP1779": [
@@ -6041,177 +5941,257 @@ window.WALK_GRAPH = {
       "walkMin": 7
     }
   ],
-  "VBUSZ_SP1734": [
+  "VBUSZ_SP1751": [
     {
-      "spId": "VBUSZ_SP1735",
-      "name": "Völgyhíd tér",
-      "distM": 48,
+      "spId": "VBUSZ_SP1859",
+      "name": "Endrődi Sándor lakótelep",
+      "distM": 10,
       "walkMin": 1
     },
     {
-      "spId": "VBUSZ_SP1728",
-      "name": "Tizenháromváros tér",
-      "distM": 213,
+      "spId": "VBUSZ_SP1737",
+      "name": "Harmat utca",
+      "distM": 211,
       "walkMin": 3
     },
     {
-      "spId": "VBUSZ_SP1650",
-      "name": "Pápai út 25.",
-      "distM": 249,
-      "walkMin": 4
+      "spId": "VBUSZ_SP1736",
+      "name": "Harmat utca",
+      "distM": 222,
+      "walkMin": 3
     },
     {
-      "spId": "VBUSZ_SP1626",
-      "name": "Pápai út 25.",
-      "distM": 257,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1729",
-      "name": "Tizenháromváros tér",
-      "distM": 259,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1725",
-      "name": "Dózsa György tér",
-      "distM": 371,
+      "spId": "VBUSZ_SP1752",
+      "name": "Endrődi Sándor utca",
+      "distM": 398,
       "walkMin": 5
     },
     {
-      "spId": "VBUSZ_SP1726",
-      "name": "Dózsa György tér",
-      "distM": 378,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1727",
-      "name": "Dózsa György tér",
+      "spId": "VBUSZ_SP1780",
+      "name": "Patak tér (Veszprém Zoo)",
       "distM": 414,
       "walkMin": 6
     },
     {
-      "spId": "VBUSZ_SP1898",
-      "name": "Dózsa György tér",
-      "distM": 454,
+      "spId": "VBUSZ_SP1779",
+      "name": "Patak tér (Veszprém Zoo)",
+      "distM": 424,
       "walkMin": 6
     },
     {
-      "spId": "VBUSZ_SP1784",
-      "name": "Dózsavárosi temető",
+      "spId": "VBUSZ_SP1782",
+      "name": "Jókai utca / Ruttner-ház",
       "distM": 462,
       "walkMin": 6
-    }
-  ],
-  "VBUSZ_SP1626": [
-    {
-      "spId": "VBUSZ_SP1650",
-      "name": "Pápai út 25.",
-      "distM": 18,
-      "walkMin": 1
-    },
-    {
-      "spId": "VBUSZ_SP1729",
-      "name": "Tizenháromváros tér",
-      "distM": 79,
-      "walkMin": 1
-    },
-    {
-      "spId": "VBUSZ_SP1728",
-      "name": "Tizenháromváros tér",
-      "distM": 167,
-      "walkMin": 3
-    },
-    {
-      "spId": "VBUSZ_SP1734",
-      "name": "Völgyhíd tér",
-      "distM": 257,
-      "walkMin": 4
     },
     {
       "spId": "VBUSZ_SP1735",
       "name": "Völgyhíd tér",
-      "distM": 303,
-      "walkMin": 4
+      "distM": 479,
+      "walkMin": 6
+    }
+  ],
+  "VBUSZ_SP1859": [
+    {
+      "spId": "VBUSZ_SP1751",
+      "name": "Endrődi Sándor lakótelep",
+      "distM": 10,
+      "walkMin": 1
     },
     {
-      "spId": "VBUSZ_SP1784",
-      "name": "Dózsavárosi temető",
-      "distM": 318,
-      "walkMin": 4
+      "spId": "VBUSZ_SP1737",
+      "name": "Harmat utca",
+      "distM": 206,
+      "walkMin": 3
     },
     {
-      "spId": "VBUSZ_SP1665",
-      "name": "Pápai úti forduló",
-      "distM": 449,
+      "spId": "VBUSZ_SP1736",
+      "name": "Harmat utca",
+      "distM": 217,
+      "walkMin": 3
+    },
+    {
+      "spId": "VBUSZ_SP1752",
+      "name": "Endrődi Sándor utca",
+      "distM": 389,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1780",
+      "name": "Patak tér (Veszprém Zoo)",
+      "distM": 416,
       "walkMin": 6
     },
     {
-      "spId": "VBUSZ_SP1726",
-      "name": "Dózsa György tér",
-      "distM": 480,
+      "spId": "VBUSZ_SP1779",
+      "name": "Patak tér (Veszprém Zoo)",
+      "distM": 426,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1782",
+      "name": "Jókai utca / Ruttner-ház",
+      "distM": 460,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1735",
+      "name": "Völgyhíd tér",
+      "distM": 489,
       "walkMin": 7
+    }
+  ],
+  "VBUSZ_SP1727": [
+    {
+      "spId": "VBUSZ_SP1898",
+      "name": "Dózsa György tér",
+      "distM": 52,
+      "walkMin": 1
     },
     {
       "spId": "VBUSZ_SP1725",
       "name": "Dózsa György tér",
-      "distM": 482,
-      "walkMin": 7
-    }
-  ],
-  "VBUSZ_SP1650": [
-    {
-      "spId": "VBUSZ_SP1626",
-      "name": "Pápai út 25.",
-      "distM": 18,
-      "walkMin": 1
-    },
-    {
-      "spId": "VBUSZ_SP1729",
-      "name": "Tizenháromváros tér",
-      "distM": 94,
+      "distM": 103,
       "walkMin": 2
     },
     {
-      "spId": "VBUSZ_SP1728",
-      "name": "Tizenháromváros tér",
-      "distM": 176,
-      "walkMin": 3
+      "spId": "VBUSZ_SP1726",
+      "name": "Dózsa György tér",
+      "distM": 115,
+      "walkMin": 2
     },
     {
-      "spId": "VBUSZ_SP1734",
-      "name": "Völgyhíd tér",
-      "distM": 249,
+      "spId": "VBUSZ_SP1639",
+      "name": "Vértanú utca",
+      "distM": 267,
       "walkMin": 4
     },
     {
-      "spId": "VBUSZ_SP1735",
-      "name": "Völgyhíd tér",
-      "distM": 295,
+      "spId": "VBUSZ_SP1769",
+      "name": "Tüzér utca",
+      "distM": 290,
       "walkMin": 4
     },
     {
-      "spId": "VBUSZ_SP1784",
-      "name": "Dózsavárosi temető",
+      "spId": "VBUSZ_SP1655",
+      "name": "Vértanú utca",
+      "distM": 309,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1770",
+      "name": "Tüzér utca",
       "distM": 336,
       "walkMin": 5
     },
     {
-      "spId": "VBUSZ_SP1665",
-      "name": "Pápai úti forduló",
-      "distM": 458,
+      "spId": "VBUSZ_SP1776",
+      "name": "Pajta utca / Aranyoskút utca",
+      "distM": 386,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1728",
+      "name": "Tizenháromváros tér",
+      "distM": 403,
       "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1735",
+      "name": "Völgyhíd tér",
+      "distM": 411,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1734",
+      "name": "Völgyhíd tér",
+      "distM": 414,
+      "walkMin": 6
+    }
+  ],
+  "VBUSZ_SP1639": [
+    {
+      "spId": "VBUSZ_SP1655",
+      "name": "Vértanú utca",
+      "distM": 41,
+      "walkMin": 1
     },
     {
       "spId": "VBUSZ_SP1726",
       "name": "Dózsa György tér",
-      "distM": 488,
-      "walkMin": 7
+      "distM": 192,
+      "walkMin": 3
     },
     {
       "spId": "VBUSZ_SP1725",
       "name": "Dózsa György tér",
-      "distM": 489,
+      "distM": 207,
+      "walkMin": 3
+    },
+    {
+      "spId": "VBUSZ_SP1898",
+      "name": "Dózsa György tér",
+      "distM": 225,
+      "walkMin": 3
+    },
+    {
+      "spId": "VBUSZ_SP1723",
+      "name": "Avar utca",
+      "distM": 254,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1727",
+      "name": "Dózsa György tér",
+      "distM": 267,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1724",
+      "name": "Avar utca",
+      "distM": 313,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1769",
+      "name": "Tüzér utca",
+      "distM": 334,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1784",
+      "name": "Dózsavárosi temető",
+      "distM": 370,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1770",
+      "name": "Tüzér utca",
+      "distM": 374,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1771",
+      "name": "Papvásár utca",
+      "distM": 400,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1772",
+      "name": "Papvásár utca",
+      "distM": 404,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1728",
+      "name": "Tizenháromváros tér",
+      "distM": 414,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1729",
+      "name": "Tizenháromváros tér",
+      "distM": 497,
       "walkMin": 7
     }
   ],
@@ -6287,6 +6267,68 @@ window.WALK_GRAPH = {
       "name": "Patak tér (Veszprém Zoo)",
       "distM": 493,
       "walkMin": 7
+    }
+  ],
+  "VBUSZ_SP1734": [
+    {
+      "spId": "VBUSZ_SP1735",
+      "name": "Völgyhíd tér",
+      "distM": 48,
+      "walkMin": 1
+    },
+    {
+      "spId": "VBUSZ_SP1728",
+      "name": "Tizenháromváros tér",
+      "distM": 213,
+      "walkMin": 3
+    },
+    {
+      "spId": "VBUSZ_SP1650",
+      "name": "Pápai út 25.",
+      "distM": 249,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1626",
+      "name": "Pápai út 25.",
+      "distM": 257,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1729",
+      "name": "Tizenháromváros tér",
+      "distM": 259,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1725",
+      "name": "Dózsa György tér",
+      "distM": 371,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1726",
+      "name": "Dózsa György tér",
+      "distM": 378,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1727",
+      "name": "Dózsa György tér",
+      "distM": 414,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1898",
+      "name": "Dózsa György tér",
+      "distM": 454,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1784",
+      "name": "Dózsavárosi temető",
+      "distM": 462,
+      "walkMin": 6
     }
   ],
   "VBUSZ_SP1728": [
@@ -6461,6 +6503,86 @@ window.WALK_GRAPH = {
       "walkMin": 7
     }
   ],
+  "VBUSZ_SP1655": [
+    {
+      "spId": "VBUSZ_SP1639",
+      "name": "Vértanú utca",
+      "distM": 41,
+      "walkMin": 1
+    },
+    {
+      "spId": "VBUSZ_SP1723",
+      "name": "Avar utca",
+      "distM": 214,
+      "walkMin": 3
+    },
+    {
+      "spId": "VBUSZ_SP1726",
+      "name": "Dózsa György tér",
+      "distM": 230,
+      "walkMin": 3
+    },
+    {
+      "spId": "VBUSZ_SP1725",
+      "name": "Dózsa György tér",
+      "distM": 246,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1898",
+      "name": "Dózsa György tér",
+      "distM": 267,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1724",
+      "name": "Avar utca",
+      "distM": 272,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1727",
+      "name": "Dózsa György tér",
+      "distM": 309,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1784",
+      "name": "Dózsavárosi temető",
+      "distM": 359,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1769",
+      "name": "Tüzér utca",
+      "distM": 361,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1770",
+      "name": "Tüzér utca",
+      "distM": 397,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1771",
+      "name": "Papvásár utca",
+      "distM": 397,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1772",
+      "name": "Papvásár utca",
+      "distM": 399,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1728",
+      "name": "Tizenháromváros tér",
+      "distM": 429,
+      "walkMin": 6
+    }
+  ],
   "VBUSZ_SP1726": [
     {
       "spId": "VBUSZ_SP1725",
@@ -6565,71 +6687,183 @@ window.WALK_GRAPH = {
       "walkMin": 7
     }
   ],
-  "VBUSZ_SP1729": [
+  "VBUSZ_SP1770": [
     {
-      "spId": "VBUSZ_SP1626",
-      "name": "Pápai út 25.",
-      "distM": 79,
+      "spId": "VBUSZ_SP1769",
+      "name": "Tüzér utca",
+      "distM": 48,
       "walkMin": 1
     },
     {
-      "spId": "VBUSZ_SP1650",
-      "name": "Pápai út 25.",
-      "distM": 94,
-      "walkMin": 2
+      "spId": "VBUSZ_SP1776",
+      "name": "Pajta utca / Aranyoskút utca",
+      "distM": 205,
+      "walkMin": 3
     },
     {
-      "spId": "VBUSZ_SP1728",
-      "name": "Tizenháromváros tér",
-      "distM": 103,
-      "walkMin": 2
-    },
-    {
-      "spId": "VBUSZ_SP1784",
-      "name": "Dózsavárosi temető",
-      "distM": 248,
+      "spId": "VBUSZ_SP1771",
+      "name": "Papvásár utca",
+      "distM": 265,
       "walkMin": 4
     },
     {
-      "spId": "VBUSZ_SP1734",
-      "name": "Völgyhíd tér",
-      "distM": 259,
+      "spId": "VBUSZ_SP1772",
+      "name": "Papvásár utca",
+      "distM": 287,
       "walkMin": 4
     },
     {
-      "spId": "VBUSZ_SP1735",
-      "name": "Völgyhíd tér",
-      "distM": 307,
+      "spId": "VBUSZ_SP1898",
+      "name": "Dózsa György tér",
+      "distM": 299,
       "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1727",
+      "name": "Dózsa György tér",
+      "distM": 336,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1639",
+      "name": "Vértanú utca",
+      "distM": 374,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1655",
+      "name": "Vértanú utca",
+      "distM": 397,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1725",
+      "name": "Dózsa György tér",
+      "distM": 398,
+      "walkMin": 5
     },
     {
       "spId": "VBUSZ_SP1726",
       "name": "Dózsa György tér",
-      "distM": 415,
+      "distM": 398,
+      "walkMin": 5
+    }
+  ],
+  "VBUSZ_SP1769": [
+    {
+      "spId": "VBUSZ_SP1770",
+      "name": "Tüzér utca",
+      "distM": 48,
+      "walkMin": 1
+    },
+    {
+      "spId": "VBUSZ_SP1776",
+      "name": "Pajta utca / Aranyoskút utca",
+      "distM": 218,
+      "walkMin": 3
+    },
+    {
+      "spId": "VBUSZ_SP1898",
+      "name": "Dózsa György tér",
+      "distM": 252,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1771",
+      "name": "Papvásár utca",
+      "distM": 283,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1727",
+      "name": "Dózsa György tér",
+      "distM": 290,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1772",
+      "name": "Papvásár utca",
+      "distM": 303,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1639",
+      "name": "Vértanú utca",
+      "distM": 334,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1725",
+      "name": "Dózsa György tér",
+      "distM": 351,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1726",
+      "name": "Dózsa György tér",
+      "distM": 351,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1655",
+      "name": "Vértanú utca",
+      "distM": 361,
+      "walkMin": 5
+    }
+  ],
+  "VBUSZ_SP1776": [
+    {
+      "spId": "VBUSZ_SP1770",
+      "name": "Tüzér utca",
+      "distM": 205,
+      "walkMin": 3
+    },
+    {
+      "spId": "VBUSZ_SP1769",
+      "name": "Tüzér utca",
+      "distM": 218,
+      "walkMin": 3
+    },
+    {
+      "spId": "VBUSZ_SP1898",
+      "name": "Dózsa György tér",
+      "distM": 375,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1727",
+      "name": "Dózsa György tér",
+      "distM": 386,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1771",
+      "name": "Papvásár utca",
+      "distM": 458,
       "walkMin": 6
     },
     {
       "spId": "VBUSZ_SP1725",
       "name": "Dózsa György tér",
-      "distM": 418,
+      "distM": 479,
       "walkMin": 6
     },
     {
-      "spId": "VBUSZ_SP1665",
-      "name": "Pápai úti forduló",
-      "distM": 461,
-      "walkMin": 6
+      "spId": "VBUSZ_SP1772",
+      "name": "Papvásár utca",
+      "distM": 480,
+      "walkMin": 7
     },
     {
-      "spId": "VBUSZ_SP1639",
-      "name": "Vértanú utca",
-      "distM": 497,
+      "spId": "VBUSZ_SP1726",
+      "name": "Dózsa György tér",
+      "distM": 486,
       "walkMin": 7
     }
   ],
-  "VBUSZ_SP1727": [
+  "VBUSZ_SP1898": [
     {
-      "spId": "VBUSZ_SP1898",
+      "spId": "VBUSZ_SP1727",
       "name": "Dózsa György tér",
       "distM": 52,
       "walkMin": 1
@@ -6637,61 +6871,135 @@ window.WALK_GRAPH = {
     {
       "spId": "VBUSZ_SP1725",
       "name": "Dózsa György tér",
-      "distM": 103,
+      "distM": 105,
       "walkMin": 2
     },
     {
       "spId": "VBUSZ_SP1726",
       "name": "Dózsa György tér",
-      "distM": 115,
+      "distM": 111,
       "walkMin": 2
     },
     {
       "spId": "VBUSZ_SP1639",
       "name": "Vértanú utca",
-      "distM": 267,
-      "walkMin": 4
+      "distM": 225,
+      "walkMin": 3
     },
     {
       "spId": "VBUSZ_SP1769",
       "name": "Tüzér utca",
-      "distM": 290,
+      "distM": 252,
       "walkMin": 4
     },
     {
       "spId": "VBUSZ_SP1655",
       "name": "Vértanú utca",
-      "distM": 309,
+      "distM": 267,
       "walkMin": 4
     },
     {
       "spId": "VBUSZ_SP1770",
       "name": "Tüzér utca",
-      "distM": 336,
-      "walkMin": 5
+      "distM": 299,
+      "walkMin": 4
     },
     {
       "spId": "VBUSZ_SP1776",
       "name": "Pajta utca / Aranyoskút utca",
-      "distM": 386,
+      "distM": 375,
       "walkMin": 5
     },
     {
       "spId": "VBUSZ_SP1728",
       "name": "Tizenháromváros tér",
-      "distM": 403,
+      "distM": 421,
       "walkMin": 6
     },
     {
       "spId": "VBUSZ_SP1735",
       "name": "Völgyhíd tér",
-      "distM": 411,
+      "distM": 454,
       "walkMin": 6
     },
     {
       "spId": "VBUSZ_SP1734",
       "name": "Völgyhíd tér",
-      "distM": 414,
+      "distM": 454,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1771",
+      "name": "Papvásár utca",
+      "distM": 470,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1723",
+      "name": "Avar utca",
+      "distM": 476,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1772",
+      "name": "Papvásár utca",
+      "distM": 484,
+      "walkMin": 7
+    }
+  ],
+  "VBUSZ_SP1723": [
+    {
+      "spId": "VBUSZ_SP1724",
+      "name": "Avar utca",
+      "distM": 66,
+      "walkMin": 1
+    },
+    {
+      "spId": "VBUSZ_SP1655",
+      "name": "Vértanú utca",
+      "distM": 214,
+      "walkMin": 3
+    },
+    {
+      "spId": "VBUSZ_SP1639",
+      "name": "Vértanú utca",
+      "distM": 254,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1772",
+      "name": "Papvásár utca",
+      "distM": 395,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1771",
+      "name": "Papvásár utca",
+      "distM": 404,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1784",
+      "name": "Dózsavárosi temető",
+      "distM": 418,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1726",
+      "name": "Dózsa György tér",
+      "distM": 443,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1725",
+      "name": "Dózsa György tér",
+      "distM": 458,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1898",
+      "name": "Dózsa György tér",
+      "distM": 476,
       "walkMin": 6
     }
   ],
@@ -6781,139 +7089,283 @@ window.WALK_GRAPH = {
       "walkMin": 6
     }
   ],
-  "VBUSZ_SP1898": [
+  "VBUSZ_SP1729": [
     {
-      "spId": "VBUSZ_SP1727",
-      "name": "Dózsa György tér",
-      "distM": 52,
+      "spId": "VBUSZ_SP1626",
+      "name": "Pápai út 25.",
+      "distM": 79,
       "walkMin": 1
     },
     {
-      "spId": "VBUSZ_SP1725",
-      "name": "Dózsa György tér",
-      "distM": 105,
+      "spId": "VBUSZ_SP1650",
+      "name": "Pápai út 25.",
+      "distM": 94,
       "walkMin": 2
-    },
-    {
-      "spId": "VBUSZ_SP1726",
-      "name": "Dózsa György tér",
-      "distM": 111,
-      "walkMin": 2
-    },
-    {
-      "spId": "VBUSZ_SP1639",
-      "name": "Vértanú utca",
-      "distM": 225,
-      "walkMin": 3
-    },
-    {
-      "spId": "VBUSZ_SP1769",
-      "name": "Tüzér utca",
-      "distM": 252,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1655",
-      "name": "Vértanú utca",
-      "distM": 267,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1770",
-      "name": "Tüzér utca",
-      "distM": 299,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1776",
-      "name": "Pajta utca / Aranyoskút utca",
-      "distM": 375,
-      "walkMin": 5
     },
     {
       "spId": "VBUSZ_SP1728",
       "name": "Tizenháromváros tér",
-      "distM": 421,
-      "walkMin": 6
+      "distM": 103,
+      "walkMin": 2
+    },
+    {
+      "spId": "VBUSZ_SP1784",
+      "name": "Dózsavárosi temető",
+      "distM": 248,
+      "walkMin": 4
     },
     {
       "spId": "VBUSZ_SP1734",
       "name": "Völgyhíd tér",
-      "distM": 454,
-      "walkMin": 6
+      "distM": 259,
+      "walkMin": 4
     },
     {
       "spId": "VBUSZ_SP1735",
       "name": "Völgyhíd tér",
-      "distM": 454,
+      "distM": 307,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1726",
+      "name": "Dózsa György tér",
+      "distM": 415,
       "walkMin": 6
     },
     {
-      "spId": "VBUSZ_SP1771",
-      "name": "Papvásár utca",
-      "distM": 470,
+      "spId": "VBUSZ_SP1725",
+      "name": "Dózsa György tér",
+      "distM": 418,
       "walkMin": 6
     },
+    {
+      "spId": "VBUSZ_SP1665",
+      "name": "Pápai úti forduló",
+      "distM": 461,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1639",
+      "name": "Vértanú utca",
+      "distM": 497,
+      "walkMin": 7
+    }
+  ],
+  "VBUSZ_SP1724": [
     {
       "spId": "VBUSZ_SP1723",
       "name": "Avar utca",
-      "distM": 476,
+      "distM": 66,
+      "walkMin": 1
+    },
+    {
+      "spId": "VBUSZ_SP1655",
+      "name": "Vértanú utca",
+      "distM": 272,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1639",
+      "name": "Vértanú utca",
+      "distM": 313,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1784",
+      "name": "Dózsavárosi temető",
+      "distM": 421,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1721",
+      "name": "Ipar utca",
+      "distM": 440,
       "walkMin": 6
     },
     {
       "spId": "VBUSZ_SP1772",
       "name": "Papvásár utca",
+      "distM": 446,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1771",
+      "name": "Papvásár utca",
+      "distM": 457,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1726",
+      "name": "Dózsa György tér",
+      "distM": 497,
+      "walkMin": 7
+    }
+  ],
+  "VBUSZ_SP1772": [
+    {
+      "spId": "VBUSZ_SP1771",
+      "name": "Papvásár utca",
+      "distM": 22,
+      "walkMin": 1
+    },
+    {
+      "spId": "VBUSZ_SP1770",
+      "name": "Tüzér utca",
+      "distM": 287,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1769",
+      "name": "Tüzér utca",
+      "distM": 303,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1723",
+      "name": "Avar utca",
+      "distM": 395,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1655",
+      "name": "Vértanú utca",
+      "distM": 399,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1639",
+      "name": "Vértanú utca",
+      "distM": 404,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1676",
+      "name": "Tüzér utcai forduló",
+      "distM": 404,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1724",
+      "name": "Avar utca",
+      "distM": 446,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1776",
+      "name": "Pajta utca / Aranyoskút utca",
+      "distM": 480,
+      "walkMin": 7
+    },
+    {
+      "spId": "VBUSZ_SP1898",
+      "name": "Dózsa György tér",
       "distM": 484,
       "walkMin": 7
     }
   ],
-  "VBUSZ_SP1665": [
+  "VBUSZ_SP1771": [
     {
-      "spId": "VBUSZ_SP1884",
-      "name": "Pápai úti forduló (körforgalom)",
-      "distM": 158,
-      "walkMin": 2
+      "spId": "VBUSZ_SP1772",
+      "name": "Papvásár utca",
+      "distM": 22,
+      "walkMin": 1
     },
     {
-      "spId": "VBUSZ_SP1883",
-      "name": "Pápai úti forduló (körforgalom)",
-      "distM": 160,
-      "walkMin": 2
+      "spId": "VBUSZ_SP1770",
+      "name": "Tüzér utca",
+      "distM": 265,
+      "walkMin": 4
     },
     {
-      "spId": "VBUSZ_SP1892",
+      "spId": "VBUSZ_SP1769",
+      "name": "Tüzér utca",
+      "distM": 283,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1655",
+      "name": "Vértanú utca",
+      "distM": 397,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1639",
+      "name": "Vértanú utca",
+      "distM": 400,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1723",
+      "name": "Avar utca",
+      "distM": 404,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1676",
+      "name": "Tüzér utcai forduló",
+      "distM": 423,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1724",
+      "name": "Avar utca",
+      "distM": 457,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1776",
+      "name": "Pajta utca / Aranyoskút utca",
+      "distM": 458,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1898",
+      "name": "Dózsa György tér",
+      "distM": 470,
+      "walkMin": 6
+    }
+  ],
+  "VBUSZ_SP1892": [
+    {
+      "spId": "VBUSZ_SP1893",
       "name": "Juhar utca",
+      "distM": 44,
+      "walkMin": 1
+    },
+    {
+      "spId": "VBUSZ_SP1721",
+      "name": "Ipar utca",
+      "distM": 409,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1665",
+      "name": "Pápai úti forduló",
       "distM": 435,
       "walkMin": 6
     },
     {
-      "spId": "VBUSZ_SP1893",
-      "name": "Juhar utca",
-      "distM": 437,
+      "spId": "VBUSZ_SP1722",
+      "name": "Ipar utca",
+      "distM": 440,
       "walkMin": 6
     },
     {
-      "spId": "VBUSZ_SP1626",
-      "name": "Pápai út 25.",
-      "distM": 449,
+      "spId": "VBUSZ_SP1883",
+      "name": "Pápai úti forduló (körforgalom)",
+      "distM": 457,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1884",
+      "name": "Pápai úti forduló (körforgalom)",
+      "distM": 475,
       "walkMin": 6
     },
     {
       "spId": "VBUSZ_SP1784",
       "name": "Dózsavárosi temető",
-      "distM": 454,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1650",
-      "name": "Pápai út 25.",
-      "distM": 458,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1729",
-      "name": "Tizenháromváros tér",
-      "distM": 461,
+      "distM": 480,
       "walkMin": 6
     }
   ],
@@ -6969,47 +7421,49 @@ window.WALK_GRAPH = {
       "walkMin": 7
     }
   ],
-  "VBUSZ_SP1892": [
-    {
-      "spId": "VBUSZ_SP1893",
-      "name": "Juhar utca",
-      "distM": 44,
-      "walkMin": 1
-    },
+  "VBUSZ_SP1722": [
     {
       "spId": "VBUSZ_SP1721",
       "name": "Ipar utca",
+      "distM": 97,
+      "walkMin": 2
+    },
+    {
+      "spId": "VBUSZ_SP1893",
+      "name": "Juhar utca",
+      "distM": 434,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1892",
+      "name": "Juhar utca",
+      "distM": 440,
+      "walkMin": 6
+    }
+  ],
+  "VBUSZ_SP1721": [
+    {
+      "spId": "VBUSZ_SP1722",
+      "name": "Ipar utca",
+      "distM": 97,
+      "walkMin": 2
+    },
+    {
+      "spId": "VBUSZ_SP1893",
+      "name": "Juhar utca",
+      "distM": 394,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1892",
+      "name": "Juhar utca",
       "distM": 409,
       "walkMin": 6
     },
     {
-      "spId": "VBUSZ_SP1665",
-      "name": "Pápai úti forduló",
-      "distM": 435,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1722",
-      "name": "Ipar utca",
+      "spId": "VBUSZ_SP1724",
+      "name": "Avar utca",
       "distM": 440,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1883",
-      "name": "Pápai úti forduló (körforgalom)",
-      "distM": 457,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1884",
-      "name": "Pápai úti forduló (körforgalom)",
-      "distM": 475,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1784",
-      "name": "Dózsavárosi temető",
-      "distM": 480,
       "walkMin": 6
     }
   ],
@@ -7055,6 +7509,56 @@ window.WALK_GRAPH = {
       "name": "Pápai úti forduló (körforgalom)",
       "distM": 491,
       "walkMin": 7
+    }
+  ],
+  "VBUSZ_SP1665": [
+    {
+      "spId": "VBUSZ_SP1884",
+      "name": "Pápai úti forduló (körforgalom)",
+      "distM": 158,
+      "walkMin": 2
+    },
+    {
+      "spId": "VBUSZ_SP1883",
+      "name": "Pápai úti forduló (körforgalom)",
+      "distM": 160,
+      "walkMin": 2
+    },
+    {
+      "spId": "VBUSZ_SP1892",
+      "name": "Juhar utca",
+      "distM": 435,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1893",
+      "name": "Juhar utca",
+      "distM": 437,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1626",
+      "name": "Pápai út 25.",
+      "distM": 449,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1784",
+      "name": "Dózsavárosi temető",
+      "distM": 454,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1650",
+      "name": "Pápai út 25.",
+      "distM": 458,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1729",
+      "name": "Tizenháromváros tér",
+      "distM": 461,
+      "walkMin": 6
     }
   ],
   "VBUSZ_SP1880": [
@@ -7637,6 +8141,118 @@ window.WALK_GRAPH = {
       "walkMin": 7
     }
   ],
+  "VBUSZ_SP1650": [
+    {
+      "spId": "VBUSZ_SP1626",
+      "name": "Pápai út 25.",
+      "distM": 18,
+      "walkMin": 1
+    },
+    {
+      "spId": "VBUSZ_SP1729",
+      "name": "Tizenháromváros tér",
+      "distM": 94,
+      "walkMin": 2
+    },
+    {
+      "spId": "VBUSZ_SP1728",
+      "name": "Tizenháromváros tér",
+      "distM": 176,
+      "walkMin": 3
+    },
+    {
+      "spId": "VBUSZ_SP1734",
+      "name": "Völgyhíd tér",
+      "distM": 249,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1735",
+      "name": "Völgyhíd tér",
+      "distM": 295,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1784",
+      "name": "Dózsavárosi temető",
+      "distM": 336,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1665",
+      "name": "Pápai úti forduló",
+      "distM": 458,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1726",
+      "name": "Dózsa György tér",
+      "distM": 488,
+      "walkMin": 7
+    },
+    {
+      "spId": "VBUSZ_SP1725",
+      "name": "Dózsa György tér",
+      "distM": 489,
+      "walkMin": 7
+    }
+  ],
+  "VBUSZ_SP1626": [
+    {
+      "spId": "VBUSZ_SP1650",
+      "name": "Pápai út 25.",
+      "distM": 18,
+      "walkMin": 1
+    },
+    {
+      "spId": "VBUSZ_SP1729",
+      "name": "Tizenháromváros tér",
+      "distM": 79,
+      "walkMin": 1
+    },
+    {
+      "spId": "VBUSZ_SP1728",
+      "name": "Tizenháromváros tér",
+      "distM": 167,
+      "walkMin": 3
+    },
+    {
+      "spId": "VBUSZ_SP1734",
+      "name": "Völgyhíd tér",
+      "distM": 257,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1735",
+      "name": "Völgyhíd tér",
+      "distM": 303,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1784",
+      "name": "Dózsavárosi temető",
+      "distM": 318,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1665",
+      "name": "Pápai úti forduló",
+      "distM": 449,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1726",
+      "name": "Dózsa György tér",
+      "distM": 480,
+      "walkMin": 7
+    },
+    {
+      "spId": "VBUSZ_SP1725",
+      "name": "Dózsa György tér",
+      "distM": 482,
+      "walkMin": 7
+    }
+  ],
   "VBUSZ_SP1742": [
     {
       "spId": "VBUSZ_SP1743",
@@ -7770,6 +8386,44 @@ window.WALK_GRAPH = {
       "spId": "VBUSZ_SP1707",
       "name": "Deák Ferenc iskola",
       "distM": 487,
+      "walkMin": 7
+    }
+  ],
+  "VBUSZ_SP1752": [
+    {
+      "spId": "VBUSZ_SP1753",
+      "name": "Kiskőrösi utca",
+      "distM": 245,
+      "walkMin": 4
+    },
+    {
+      "spId": "VBUSZ_SP1859",
+      "name": "Endrődi Sándor lakótelep",
+      "distM": 389,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1737",
+      "name": "Harmat utca",
+      "distM": 394,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1751",
+      "name": "Endrődi Sándor lakótelep",
+      "distM": 398,
+      "walkMin": 5
+    },
+    {
+      "spId": "VBUSZ_SP1736",
+      "name": "Harmat utca",
+      "distM": 405,
+      "walkMin": 6
+    },
+    {
+      "spId": "VBUSZ_SP1767",
+      "name": "Szegfű utca",
+      "distM": 481,
       "walkMin": 7
     }
   ],
@@ -8968,622 +9622,6 @@ window.WALK_GRAPH = {
       "spId": "VBUSZ_SP1804",
       "name": "Március 15. utca",
       "distM": 458,
-      "walkMin": 6
-    }
-  ],
-  "VBUSZ_SP1639": [
-    {
-      "spId": "VBUSZ_SP1655",
-      "name": "Vértanú utca",
-      "distM": 41,
-      "walkMin": 1
-    },
-    {
-      "spId": "VBUSZ_SP1726",
-      "name": "Dózsa György tér",
-      "distM": 192,
-      "walkMin": 3
-    },
-    {
-      "spId": "VBUSZ_SP1725",
-      "name": "Dózsa György tér",
-      "distM": 207,
-      "walkMin": 3
-    },
-    {
-      "spId": "VBUSZ_SP1898",
-      "name": "Dózsa György tér",
-      "distM": 225,
-      "walkMin": 3
-    },
-    {
-      "spId": "VBUSZ_SP1723",
-      "name": "Avar utca",
-      "distM": 254,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1727",
-      "name": "Dózsa György tér",
-      "distM": 267,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1724",
-      "name": "Avar utca",
-      "distM": 313,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1769",
-      "name": "Tüzér utca",
-      "distM": 334,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1784",
-      "name": "Dózsavárosi temető",
-      "distM": 370,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1770",
-      "name": "Tüzér utca",
-      "distM": 374,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1771",
-      "name": "Papvásár utca",
-      "distM": 400,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1772",
-      "name": "Papvásár utca",
-      "distM": 404,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1728",
-      "name": "Tizenháromváros tér",
-      "distM": 414,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1729",
-      "name": "Tizenháromváros tér",
-      "distM": 497,
-      "walkMin": 7
-    }
-  ],
-  "VBUSZ_SP1655": [
-    {
-      "spId": "VBUSZ_SP1639",
-      "name": "Vértanú utca",
-      "distM": 41,
-      "walkMin": 1
-    },
-    {
-      "spId": "VBUSZ_SP1723",
-      "name": "Avar utca",
-      "distM": 214,
-      "walkMin": 3
-    },
-    {
-      "spId": "VBUSZ_SP1726",
-      "name": "Dózsa György tér",
-      "distM": 230,
-      "walkMin": 3
-    },
-    {
-      "spId": "VBUSZ_SP1725",
-      "name": "Dózsa György tér",
-      "distM": 246,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1898",
-      "name": "Dózsa György tér",
-      "distM": 267,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1724",
-      "name": "Avar utca",
-      "distM": 272,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1727",
-      "name": "Dózsa György tér",
-      "distM": 309,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1784",
-      "name": "Dózsavárosi temető",
-      "distM": 359,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1769",
-      "name": "Tüzér utca",
-      "distM": 361,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1770",
-      "name": "Tüzér utca",
-      "distM": 397,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1771",
-      "name": "Papvásár utca",
-      "distM": 397,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1772",
-      "name": "Papvásár utca",
-      "distM": 399,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1728",
-      "name": "Tizenháromváros tér",
-      "distM": 429,
-      "walkMin": 6
-    }
-  ],
-  "VBUSZ_SP1723": [
-    {
-      "spId": "VBUSZ_SP1724",
-      "name": "Avar utca",
-      "distM": 66,
-      "walkMin": 1
-    },
-    {
-      "spId": "VBUSZ_SP1655",
-      "name": "Vértanú utca",
-      "distM": 214,
-      "walkMin": 3
-    },
-    {
-      "spId": "VBUSZ_SP1639",
-      "name": "Vértanú utca",
-      "distM": 254,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1772",
-      "name": "Papvásár utca",
-      "distM": 395,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1771",
-      "name": "Papvásár utca",
-      "distM": 404,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1784",
-      "name": "Dózsavárosi temető",
-      "distM": 418,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1726",
-      "name": "Dózsa György tér",
-      "distM": 443,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1725",
-      "name": "Dózsa György tér",
-      "distM": 458,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1898",
-      "name": "Dózsa György tér",
-      "distM": 476,
-      "walkMin": 6
-    }
-  ],
-  "VBUSZ_SP1770": [
-    {
-      "spId": "VBUSZ_SP1769",
-      "name": "Tüzér utca",
-      "distM": 48,
-      "walkMin": 1
-    },
-    {
-      "spId": "VBUSZ_SP1776",
-      "name": "Pajta utca / Aranyoskút utca",
-      "distM": 205,
-      "walkMin": 3
-    },
-    {
-      "spId": "VBUSZ_SP1771",
-      "name": "Papvásár utca",
-      "distM": 265,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1772",
-      "name": "Papvásár utca",
-      "distM": 287,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1898",
-      "name": "Dózsa György tér",
-      "distM": 299,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1727",
-      "name": "Dózsa György tér",
-      "distM": 336,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1639",
-      "name": "Vértanú utca",
-      "distM": 374,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1655",
-      "name": "Vértanú utca",
-      "distM": 397,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1725",
-      "name": "Dózsa György tér",
-      "distM": 398,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1726",
-      "name": "Dózsa György tér",
-      "distM": 398,
-      "walkMin": 5
-    }
-  ],
-  "VBUSZ_SP1769": [
-    {
-      "spId": "VBUSZ_SP1770",
-      "name": "Tüzér utca",
-      "distM": 48,
-      "walkMin": 1
-    },
-    {
-      "spId": "VBUSZ_SP1776",
-      "name": "Pajta utca / Aranyoskút utca",
-      "distM": 218,
-      "walkMin": 3
-    },
-    {
-      "spId": "VBUSZ_SP1898",
-      "name": "Dózsa György tér",
-      "distM": 252,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1771",
-      "name": "Papvásár utca",
-      "distM": 283,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1727",
-      "name": "Dózsa György tér",
-      "distM": 290,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1772",
-      "name": "Papvásár utca",
-      "distM": 303,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1639",
-      "name": "Vértanú utca",
-      "distM": 334,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1725",
-      "name": "Dózsa György tér",
-      "distM": 351,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1726",
-      "name": "Dózsa György tér",
-      "distM": 351,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1655",
-      "name": "Vértanú utca",
-      "distM": 361,
-      "walkMin": 5
-    }
-  ],
-  "VBUSZ_SP1776": [
-    {
-      "spId": "VBUSZ_SP1770",
-      "name": "Tüzér utca",
-      "distM": 205,
-      "walkMin": 3
-    },
-    {
-      "spId": "VBUSZ_SP1769",
-      "name": "Tüzér utca",
-      "distM": 218,
-      "walkMin": 3
-    },
-    {
-      "spId": "VBUSZ_SP1898",
-      "name": "Dózsa György tér",
-      "distM": 375,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1727",
-      "name": "Dózsa György tér",
-      "distM": 386,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1771",
-      "name": "Papvásár utca",
-      "distM": 458,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1725",
-      "name": "Dózsa György tér",
-      "distM": 479,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1772",
-      "name": "Papvásár utca",
-      "distM": 480,
-      "walkMin": 7
-    },
-    {
-      "spId": "VBUSZ_SP1726",
-      "name": "Dózsa György tér",
-      "distM": 486,
-      "walkMin": 7
-    }
-  ],
-  "VBUSZ_SP1724": [
-    {
-      "spId": "VBUSZ_SP1723",
-      "name": "Avar utca",
-      "distM": 66,
-      "walkMin": 1
-    },
-    {
-      "spId": "VBUSZ_SP1655",
-      "name": "Vértanú utca",
-      "distM": 272,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1639",
-      "name": "Vértanú utca",
-      "distM": 313,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1784",
-      "name": "Dózsavárosi temető",
-      "distM": 421,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1721",
-      "name": "Ipar utca",
-      "distM": 440,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1772",
-      "name": "Papvásár utca",
-      "distM": 446,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1771",
-      "name": "Papvásár utca",
-      "distM": 457,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1726",
-      "name": "Dózsa György tér",
-      "distM": 497,
-      "walkMin": 7
-    }
-  ],
-  "VBUSZ_SP1772": [
-    {
-      "spId": "VBUSZ_SP1771",
-      "name": "Papvásár utca",
-      "distM": 22,
-      "walkMin": 1
-    },
-    {
-      "spId": "VBUSZ_SP1770",
-      "name": "Tüzér utca",
-      "distM": 287,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1769",
-      "name": "Tüzér utca",
-      "distM": 303,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1723",
-      "name": "Avar utca",
-      "distM": 395,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1655",
-      "name": "Vértanú utca",
-      "distM": 399,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1639",
-      "name": "Vértanú utca",
-      "distM": 404,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1676",
-      "name": "Tüzér utcai forduló",
-      "distM": 404,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1724",
-      "name": "Avar utca",
-      "distM": 446,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1776",
-      "name": "Pajta utca / Aranyoskút utca",
-      "distM": 480,
-      "walkMin": 7
-    },
-    {
-      "spId": "VBUSZ_SP1898",
-      "name": "Dózsa György tér",
-      "distM": 484,
-      "walkMin": 7
-    }
-  ],
-  "VBUSZ_SP1771": [
-    {
-      "spId": "VBUSZ_SP1772",
-      "name": "Papvásár utca",
-      "distM": 22,
-      "walkMin": 1
-    },
-    {
-      "spId": "VBUSZ_SP1770",
-      "name": "Tüzér utca",
-      "distM": 265,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1769",
-      "name": "Tüzér utca",
-      "distM": 283,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1655",
-      "name": "Vértanú utca",
-      "distM": 397,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1639",
-      "name": "Vértanú utca",
-      "distM": 400,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1723",
-      "name": "Avar utca",
-      "distM": 404,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1676",
-      "name": "Tüzér utcai forduló",
-      "distM": 423,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1724",
-      "name": "Avar utca",
-      "distM": 457,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1776",
-      "name": "Pajta utca / Aranyoskút utca",
-      "distM": 458,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1898",
-      "name": "Dózsa György tér",
-      "distM": 470,
-      "walkMin": 6
-    }
-  ],
-  "VBUSZ_SP1722": [
-    {
-      "spId": "VBUSZ_SP1721",
-      "name": "Ipar utca",
-      "distM": 97,
-      "walkMin": 2
-    },
-    {
-      "spId": "VBUSZ_SP1893",
-      "name": "Juhar utca",
-      "distM": 434,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1892",
-      "name": "Juhar utca",
-      "distM": 440,
-      "walkMin": 6
-    }
-  ],
-  "VBUSZ_SP1721": [
-    {
-      "spId": "VBUSZ_SP1722",
-      "name": "Ipar utca",
-      "distM": 97,
-      "walkMin": 2
-    },
-    {
-      "spId": "VBUSZ_SP1893",
-      "name": "Juhar utca",
-      "distM": 394,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1892",
-      "name": "Juhar utca",
-      "distM": 409,
-      "walkMin": 6
-    },
-    {
-      "spId": "VBUSZ_SP1724",
-      "name": "Avar utca",
-      "distM": 440,
       "walkMin": 6
     }
   ],
@@ -13824,44 +13862,6 @@ window.WALK_GRAPH = {
       "spId": "VBUSZ_SP1759",
       "name": "Radnóti Miklós tér",
       "distM": 451,
-      "walkMin": 6
-    }
-  ],
-  "VBUSZ_SP1777": [
-    {
-      "spId": "VBUSZ_SP1778",
-      "name": "Csutorás utca",
-      "distM": 277,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1782",
-      "name": "Jókai utca / Ruttner-ház",
-      "distM": 288,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1775",
-      "name": "Jókai utca / Ruttner-ház",
-      "distM": 300,
-      "walkMin": 4
-    },
-    {
-      "spId": "VBUSZ_SP1779",
-      "name": "Patak tér (Veszprém Zoo)",
-      "distM": 336,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1780",
-      "name": "Patak tér (Veszprém Zoo)",
-      "distM": 350,
-      "walkMin": 5
-    },
-    {
-      "spId": "VBUSZ_SP1774",
-      "name": "Ranolder János tér",
-      "distM": 443,
       "walkMin": 6
     }
   ],

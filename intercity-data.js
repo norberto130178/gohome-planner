@@ -1,7 +1,7 @@
 // intercity-data.js — AUTO-GENERÁLT, ne szerkeszd kézzel
 // Forrás: gtfs.menetbrand.com/download/volanbusz/ (VOLÁNBUSZ hivatalos GTFS-tükör)
 // Frissítés: _gtfs_update/ scriptek (09-regenerate-intercity.js + 10-apply-intercity.js)
-// Generálva: 2026-08-21
+// Generálva: 2026-12-01
 
 window.INTERCITY_BUSES_FULL = [
   {
@@ -695,10 +695,10 @@ window.INTERCITY_BUSES_FULL = [
       },
       {
         "name": "Veszprém, Színház",
-        "lat": 47.09187,
-        "lon": 17.9061,
+        "lat": 47.091208,
+        "lon": 17.907847,
         "spId": "VOLAN_hkir_558558_2",
-        "citySpId": "VBUSZ_SP1670",
+        "citySpId": "VBUSZ_SP2185",
         "platformCode": ""
       },
       {
@@ -2190,10 +2190,10 @@ window.INTERCITY_BUSES_FULL = [
       },
       {
         "name": "Veszprém, Színház",
-        "lat": 47.09187,
-        "lon": 17.9061,
+        "lat": 47.091208,
+        "lon": 17.907847,
         "spId": "VOLAN_hkir_558558_2",
-        "citySpId": "VBUSZ_SP1670",
+        "citySpId": "VBUSZ_SP2185",
         "platformCode": ""
       },
       {
@@ -3384,10 +3384,10 @@ window.INTERCITY_BUSES_FULL = [
       },
       {
         "name": "Veszprém, Színház",
-        "lat": 47.09187,
-        "lon": 17.9061,
+        "lat": 47.091208,
+        "lon": 17.907847,
         "spId": "VOLAN_hkir_558558_2",
-        "citySpId": "VBUSZ_SP1670",
+        "citySpId": "VBUSZ_SP2185",
         "platformCode": ""
       },
       {
@@ -3444,28 +3444,6 @@ window.INTERCITY_BUSES_FULL = [
         ],
         "origin": "Balatonfüred, autóbusz-állomás",
         "originDep": 1000,
-        "terminus": "Veszprém, autóbusz-állomás",
-        "continuesBeyondModel": false
-      },
-      {
-        "dayTypes": [
-          "tanszunet"
-        ],
-        "deps": [
-          1180,
-          1181,
-          1182,
-          1183,
-          1184,
-          1185,
-          1187,
-          1191,
-          1193,
-          1194,
-          1195
-        ],
-        "origin": "Balatonfüred, autóbusz-állomás",
-        "originDep": 1150,
         "terminus": "Veszprém, autóbusz-állomás",
         "continuesBeyondModel": false
       }
@@ -3680,10 +3658,10 @@ window.INTERCITY_BUSES_FULL = [
       },
       {
         "name": "Veszprém, Színház",
-        "lat": 47.09187,
-        "lon": 17.9061,
+        "lat": 47.091208,
+        "lon": 17.907847,
         "spId": "VOLAN_hkir_558558_2",
-        "citySpId": "VBUSZ_SP1670",
+        "citySpId": "VBUSZ_SP2185",
         "platformCode": ""
       },
       {
@@ -4015,10 +3993,10 @@ window.INTERCITY_BUSES_FULL = [
       },
       {
         "name": "Veszprém, Színház",
-        "lat": 47.09187,
-        "lon": 17.9061,
+        "lat": 47.091208,
+        "lon": 17.907847,
         "spId": "VOLAN_hkir_558558_2",
-        "citySpId": "VBUSZ_SP1670",
+        "citySpId": "VBUSZ_SP2185",
         "platformCode": ""
       },
       {
@@ -4474,10 +4452,10 @@ window.INTERCITY_BUSES_FULL = [
       },
       {
         "name": "Veszprém, Színház",
-        "lat": 47.09187,
-        "lon": 17.9061,
+        "lat": 47.091208,
+        "lon": 17.907847,
         "spId": "VOLAN_hkir_558558_2",
-        "citySpId": "VBUSZ_SP1670",
+        "citySpId": "VBUSZ_SP2185",
         "platformCode": ""
       },
       {

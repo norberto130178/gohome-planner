@@ -344,6 +344,20 @@ function BusTimetableModal({ busId, onClose, fromStop, isWeekend: isWeekendProp,
     return { bus, deps, nextIdx: nextIdx >= 0 ? nextIdx : 0 };
   });
 
+  const usedFootnotes = [];
+  for (const { deps } of dirData) for (const d of deps) {
+    if (!d.note) continue;
+    const fn = d.bus.footnotes || {};
+    for (const ch of String(d.note)) {
+      const raw = fn[ch] || fn[ch.toUpperCase()];
+      if (!raw) continue;
+      const [huText, enText] = raw.split(' / ');
+      const text = lang === "hu" ? huText : (enText || huText);
+      const k = ch.toUpperCase();
+      if (!usedFootnotes.some(f => f.k === k && f.text === text)) usedFootnotes.push({ k, text });
+    }
+  }
+
   // All hooks before any early return
   const [selected, setSelected] = React.useState(() => {
     const dirIdx = fromStop
@@ -485,7 +499,7 @@ function BusTimetableModal({ busId, onClose, fromStop, isWeekend: isWeekendProp,
             <div style={{ fontSize: 11, opacity: 0.8, display:'flex', gap:6, flexWrap:'wrap', alignItems:'center' }}>
               {(['workday','schoolholiday','weekend']).map(dt => {
                 const label = dt === 'workday' ? (t.workday || 'Hétköznap') : dt === 'schoolholiday' ? (t.schoolHolidayLabel || 'Tanszünet') : (t.weekend || 'Hétvége');
-                const hasData = allDirs.some(b => b.departures[dt] && Object.keys(b.departures[dt]).length > 0);
+                const hasData = allBlocks.some(b => b.departures[dt] && Object.keys(b.departures[dt]).length > 0);
                 if (!hasData && dt !== activeDayType) return null;
                 return (
                   <button key={dt} onClick={() => setActiveDayType(dt)} style={{
@@ -606,19 +620,14 @@ function BusTimetableModal({ busId, onClose, fromStop, isWeekend: isWeekendProp,
           </div>
         )}
 
-        {/* Footnotes legend */}
-        {allBlocks.some(b => b.footnotes && Object.keys(b.footnotes).length > 0) && (
+        {/* Footnotes legend -- only the notes used by the departures shown for the active
+            day type (compound notes like "Hv" split per character, case-insensitive) */}
+        {usedFootnotes.length > 0 && (
           <div style={{ flexShrink:0, borderTop:'1px solid var(--line)', padding:'8px 14px', background:'#fafafa' }}>
-            {allBlocks.filter(b => b.footnotes).map((b, di) => (
-              Object.entries(b.footnotes).map(([k, v]) => {
-                const [huText, enText] = v.split(' / ');
-                const text = lang === "hu" ? huText : (enText || huText);
-                return (
-                  <div key={`${di}-${k}`} style={{ fontSize:11, color:'var(--ink-soft)', lineHeight:1.5 }}>
-                    <sup style={{fontWeight:900}}>{k}</sup> {text}
-                  </div>
-                );
-              })
+            {usedFootnotes.map(({ k, text }) => (
+              <div key={`${k}|${text}`} style={{ fontSize:11, color:'var(--ink-soft)', lineHeight:1.5 }}>
+                <sup style={{fontWeight:900}}>{k}</sup> {text}
+              </div>
             ))}
           </div>
         )}

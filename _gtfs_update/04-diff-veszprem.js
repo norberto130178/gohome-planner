@@ -72,6 +72,7 @@ for (const bus of appBuses) {
   const gtfsAgg = { workday: {}, schoolholiday: {}, weekend: {} };
   let noAnchorCount = 0;
   for (const t of best.trips) {
+    if (!gtfsAgg[t.bucket]) continue; // 'special' (Christmas Eve etc.), see 03-extract
     let val = t.stopTimes[anchorStopId];
     if (val === undefined && anchorFallback) val = t.stopTimes[anchorFallback];
     if (val === undefined) { noAnchorCount++; continue; }

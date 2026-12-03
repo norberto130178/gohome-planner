@@ -9,9 +9,10 @@
 const fs = require('fs');
 const path = require('path');
 const { parseCsv } = require('./lib/csv');
+// WORKDAY_CUTOFF / SPECIAL_DATES: lib/calendar.js -- update there on every feed refresh
+const { bucketForDates } = require('./lib/calendar');
 
 const DIR = path.join(__dirname, 'veszprem');
-const WORKDAY_CUTOFF = '20261213'; // last day of the school-term "_HP" service block (inclusive) -- 2026-11 feed: covers 20261101-20261213, no schoolholiday period in it
 
 const calDates = parseCsv(path.join(DIR, 'calendar_dates.txt'));
 const serviceDates = new Map();
@@ -24,10 +25,7 @@ for (const row of calDates) {
 }
 
 function bucketForService(sid) {
-  if (sid.endsWith('_SZ') || sid.endsWith('_VV')) return 'weekend';
-  const dates = serviceDates.get(sid) || new Set();
-  const minDate = [...dates].sort()[0];
-  return minDate && minDate <= WORKDAY_CUTOFF ? 'workday' : 'schoolholiday';
+  return bucketForDates(sid, [...(serviceDates.get(sid) || [])]);
 }
 
 const routes = parseCsv(path.join(DIR, 'routes.txt'));

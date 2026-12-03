@@ -188,7 +188,7 @@ function RouteCard({ route, index, isPrimary, t, style, isWeekend, dayType, nowM
               </span>
               {localOriginDep != null && <span style={{fontSize:12,marginLeft:6,opacity:0.7}}>({fmt(localOriginDep)})</span>}
             </div>
-            <div className="step-sub">{window.cityPlatformLabel(route.transferLocalSpId, route.transferStop)}</div>
+            <div className="step-sub">{window.cityPlatformLabel(route.transferLocalSpId, route.transferLocalStop || route.transferStop)}</div>
             {route.walkAtTransfer && route.waitAtTransfer - route.walkAtTransfer.walkMin > 0 && (
               <div className="wait-pill">⏱ {route.waitAtTransfer - route.walkAtTransfer.walkMin} {t.min} {t.waitTime}</div>
             )}

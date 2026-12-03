@@ -65,6 +65,7 @@ for (const bus of appBuses) {
   const pending = new Map(); // "bucket|minute" -> Set(shapeId)
 
   for (const t of best.trips) {
+    if (!byBucket[t.bucket]) continue; // 'special' (Christmas Eve etc.), see 03-extract
     if (!t.shapeId) { skippedNoShape++; continue; }
     let val = t.stopTimes[anchorStopId];
     if (val === undefined && anchorFallback) val = t.stopTimes[anchorFallback];

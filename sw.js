@@ -1,4 +1,4 @@
-const CACHE = 'hazaut-v3.59';
+const CACHE = 'hazaut-v3.60';
 
 const PRECACHE = [
   '/',

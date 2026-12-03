@@ -1020,7 +1020,11 @@ window.printCard = function (cardEl) {
 // leggyakoribb jelöletlen, a többi betűjelet kap (a, b, ...) magyarázattal, mint a
 // nyomtatott menetrendekben. `lineIds`: csak ezek a vonalak (a nézőben bekapcsolt
 // chipek); null = mind. Ugyanazt a #__printPortal-t használja, mint a printCard.
-window.printStopTimetable = function (label, lineIds, lang) {
+// `mode`: 'intercity' (alapértelmezés) vagy 'city' -- a helyi megállóknál a menetrend
+// saját jelölései (footnotes, pl. V, H, T) kerülnek a percek mellé, magyarázattal; a
+// fő iránytól eltérő végállomású (nem variáns) blokkok indulásai betűjelet kapnak.
+window.printStopTimetable = function (label, lineIds, lang, mode) {
+  const city = mode === 'city';
   const t = (window.I18N && window.I18N[lang || "hu"]) || window.I18N?.hu || {};
   const fmt2 = (n) => String(n).padStart(2, "0");
   const esc = (s) => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -1030,48 +1034,68 @@ window.printStopTimetable = function (label, lineIds, lang) {
     ["weekend", t.weekend || "Hétvége"],
   ];
 
-  // busId -> { bus, deps: { dayType: [{mins, dest}] } }
+  // busId -> { bus, deps: { dayType: [{mins, dest, note, variant, fn}] } }
   const lines = new Map();
   for (const [dt] of dayTypes) {
-    for (const d of window.getIntercityDeparturesForPlatformLabel(label, dt)) {
+    const src = city ? window.getCityDeparturesForPlatformLabel(label, dt) : window.getIntercityDeparturesForPlatformLabel(label, dt);
+    for (const d of src) {
       if (lineIds && !lineIds.has(d.bus.id)) continue;
       if (!lines.has(d.bus.id)) lines.set(d.bus.id, { bus: d.bus, deps: {} });
       const entry = lines.get(d.bus.id);
-      (entry.deps[dt] = entry.deps[dt] || []).push({ mins: d.mins, dest: d.terminus || d.to || "" });
+      (entry.deps[dt] = entry.deps[dt] || []).push(city
+        ? { mins: d.mins, dest: d.bus.stops[d.bus.stops.length - 1].name, note: d.note || "", variant: !!d.bus.variantOf, fn: d.bus.footnotes || {} }
+        : { mins: d.mins, dest: d.terminus || d.to || "" });
     }
   }
   const sorted = [...lines.values()].sort((a, b) => parseFloat(a.bus.id) - parseFloat(b.bus.id) || a.bus.id.localeCompare(b.bus.id));
 
+  const title = city ? (t.printCityTimetableTitle || "Helyi buszok indulásai") : (t.printTimetableTitle || "Helyközi buszok indulásai");
   let html = `<div class="pst-head"><div class="pst-title">🚏 ${esc(label)}</div>` +
-    `<div class="pst-sub">${esc(t.printTimetableTitle || "Helyközi buszok indulásai")} · ${esc(t.printedOn || "Nyomtatva")}: ${new Date().toLocaleDateString(lang === "en" ? "en-GB" : "hu-HU")}</div></div>`;
+    `<div class="pst-sub">${esc(title)} · ${esc(t.printedOn || "Nyomtatva")}: ${new Date().toLocaleDateString(lang === "en" ? "en-GB" : "hu-HU")}</div></div>`;
 
-  html += `<div class="pst-lines-wrap">`;
+  html += `<div class="pst-lines-wrap${sorted.length > 4 ? " pst-many" : ""}">`;
   for (const { bus, deps } of sorted) {
-    // Végállomás-jelölés: a leggyakoribb jelöletlen, a többi a, b, c...
+    // Végállomás-jelölés: a leggyakoribb jelöletlen, a többi a, b, c... (helyinél csak a
+    // nem variáns blokkok -- a variánsokat a saját menetrendi jelölésük írja le)
     const destCount = new Map();
-    for (const arr of Object.values(deps)) for (const d of arr) destCount.set(d.dest, (destCount.get(d.dest) || 0) + 1);
+    for (const arr of Object.values(deps)) for (const d of arr) if (!d.variant) destCount.set(d.dest, (destCount.get(d.dest) || 0) + 1);
     const dests = [...destCount.entries()].sort((a, b) => b[1] - a[1]).map(e => e[0]);
     const mark = new Map(dests.map((d, i) => [d, i === 0 ? "" : String.fromCharCode(96 + i)]));
+    // Helyi menetrendi jelölések (percenként) és a magyarázatuk
+    const noteLegend = [];
+    const noteMark = (d) => {
+      if (!city || !d.note) return "";
+      for (const ch of String(d.note)) {
+        const raw = d.fn[ch] || d.fn[ch.toUpperCase()];
+        if (!raw) continue;
+        const [hu, en] = raw.split(" / ");
+        const text = lang === "en" ? (en || hu) : hu;
+        if (!noteLegend.some(x => x.k === ch && x.text === text)) noteLegend.push({ k: ch, text });
+      }
+      return String(d.note);
+    };
+    const markOf = (d) => (d.variant ? "" : (mark.get(d.dest) || "")) + noteMark(d);
 
     const hours = new Set();
     for (const arr of Object.values(deps)) for (const d of arr) hours.add(Math.floor(d.mins / 60));
     const hourList = [...hours].sort((a, b) => a - b);
 
     html += `<div class="pst-line"><div class="pst-line-head"><span class="pst-badge" style="background:${esc(bus.color)}">${esc(bus.id)}</span>` +
-      `<span class="pst-dest">${esc(t.printTowards || "Végállomás")}: <b>${esc(dests[0] || "")}</b></span></div>`;
+      `<span class="pst-dest">${esc(t.printTowards || "Végállomás")}: <b>${esc(dests[0] || Object.values(deps).flat()[0]?.dest || "")}</b></span></div>`;
     html += `<table class="pst-table"><thead><tr><th class="pst-h">${esc(t.printHour || "Óra")}</th>` +
       dayTypes.map(([, name]) => `<th>${esc(name)}</th>`).join("") + `</tr></thead><tbody>`;
     for (const h of hourList) {
       html += `<tr><td class="pst-h">${h}</td>`;
       for (const [dt] of dayTypes) {
         const cell = (deps[dt] || []).filter(d => Math.floor(d.mins / 60) === h).sort((a, b) => a.mins - b.mins)
-          .map(d => `${fmt2(d.mins % 60)}${mark.get(d.dest) ? `<sup>${mark.get(d.dest)}</sup>` : ""}`);
+          .map(d => { const mk = markOf(d); return `${fmt2(d.mins % 60)}${mk ? `<sup>${esc(mk)}</sup>` : ""}`; });
         html += `<td>${cell.join(" ") || "<span class=\"pst-none\">–</span>"}</td>`;
       }
       html += `</tr>`;
     }
     html += `</tbody></table>`;
-    const legend = dests.slice(1).map(d => `<span><sup>${mark.get(d)}</sup> ${esc(d)}</span>`);
+    const legend = dests.slice(1).map(d => `<span><sup>${mark.get(d)}</sup> ${esc(d)}</span>`)
+      .concat(noteLegend.map(x => `<span><sup>${esc(x.k)}</sup> ${esc(x.text)}</span>`));
     if (legend.length) html += `<div class="pst-legend">${legend.join("")}</div>`;
     html += `</div>`;
   }

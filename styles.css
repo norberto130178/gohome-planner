@@ -1067,4 +1067,12 @@ select:focus-visible,
     font-size: 10px; margin-top: 3px;
     display: flex; flex-wrap: wrap; gap: 2px 10px;
   }
+  /* Sok vonal (forgalmas helyi megálló): három hasáb, tömörebb táblák. */
+  #__printPortal .pst-lines-wrap.pst-many { column-count: 3; column-gap: 10px; }
+  #__printPortal .pst-many .pst-line { margin-bottom: 8px; }
+  #__printPortal .pst-many .pst-table { font-size: 9.5px; }
+  #__printPortal .pst-many .pst-table th,
+  #__printPortal .pst-many .pst-table td { padding: 1px 3px; }
+  #__printPortal .pst-many .pst-table .pst-h { width: 20px; }
+  #__printPortal .pst-many .pst-legend { font-size: 9px; }
 }

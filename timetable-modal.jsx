@@ -1554,9 +1554,9 @@ function StopTimetableModal({ onClose, dayType, lang, initialStop, initialMode }
               {dayTabs}
             </div>
           </div>
-          {selectedStop && viewMode === 'intercity' && lines.length > 0 && window.printStopTimetable && (
+          {selectedStop && lines.length > 0 && window.printStopTimetable && (
             <button
-              onClick={() => window.printStopTimetable(selectedStop, activeIds, lang)}
+              onClick={() => window.printStopTimetable(selectedStop, activeIds, lang, viewMode)}
               title={t.printStopTimetable || "Megálló menetrendjének nyomtatása"}
               aria-label={t.printStopTimetable || "Megálló menetrendjének nyomtatása"}
               style={{

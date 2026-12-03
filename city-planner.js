@@ -64,6 +64,8 @@ window.planCityRoutes = function planCityRoutes({
         for (const dep of U.getDepartures(bus, dayType)) {
           const boardAt  = dep + fromOff;
           if (boardAt < earliestBoard) continue;
+          // jelölt menet (pl. V: kihagyja a megállót, H: rövidebb, o/v: csak szombat/vasárnap)
+          if (!U.depOk(bus, dayType, dep, now, fromS, toS)) continue;
           const arriveAt = dep + toOff;
 
           const key = `D|${bus.id}|${bus.direction}|${dep}|${fromS.spId}|${toS.spId}`;
@@ -108,6 +110,7 @@ window.planCityRoutes = function planCityRoutes({
       // bus1-en, ebből a fromS1-ből nézve (ha van ilyen egyáltalán)
       const reachableToOffs1 = toOccs1.filter(s => s.offset > fromOff1).map(s => s.offset);
       const bestToOff1 = reachableToOffs1.length ? Math.min(...reachableToOffs1) : null;
+      const bestToS1 = bestToOff1 === null ? null : toOccs1.find(s => s.offset === bestToOff1);
 
       for (const ts of forwardStops) {
         for (const bus2 of buses) {
@@ -162,16 +165,19 @@ window.planCityRoutes = function planCityRoutes({
             for (const dep1 of deps1) {
               const boardAt1   = dep1 + fromOff1;
               if (boardAt1 < earliestBoard) continue;
+              if (!U.depOk(bus1, dayType, dep1, now, fromS1, ts)) continue;
               const arriveAtTs = dep1 + ts.offset;
+              const stayOk1 = bestToS1 !== null && U.depOk(bus1, dayType, dep1, now, fromS1, bestToS1);
 
               for (const dep2 of deps2) {
                 const boardAt2 = dep2 + tsOff2;
                 if (boardAt2 < arriveAtTs + transferWalkMin) continue;
+                if (!U.depOk(bus2, dayType, dep2, now, stop2AtTs, toS2)) continue;
 
                 const arriveAt = dep2 + toOff2;
 
                 // Skip if staying on bus1 would reach toStop at least as early
-                if (bestToOff1 !== null && dep1 + bestToOff1 <= arriveAt) continue;
+                if (stayOk1 && dep1 + bestToOff1 <= arriveAt) continue;
 
                 const key = `T|${bus1.id}|${bus1.direction}|${dep1}|${bus2.id}|${bus2.direction}|${dep2}|${ts.name}|${fromS1.spId}|${toS2.spId}`;
                 if (seen.has(key)) continue;
@@ -230,6 +236,7 @@ window.planCityRoutes = function planCityRoutes({
       const forwardStops = bus1.stops.filter(s => s.offset > fromOff1);
       const reachableToOffs1 = toOccs1.filter(s => s.offset > fromOff1).map(s => s.offset);
       const bestToOff1 = reachableToOffs1.length ? Math.min(...reachableToOffs1) : null;
+      const bestToS1 = bestToOff1 === null ? null : toOccs1.find(s => s.offset === bestToOff1);
 
     for (const ts of forwardStops) {
       const neighbors = walkGraph[ts.spId] || [];
@@ -270,11 +277,14 @@ window.planCityRoutes = function planCityRoutes({
           for (const dep1 of deps1) {
             const boardAt1 = dep1 + fromOff1;
             if (boardAt1 < earliestBoard) continue;
+            if (!U.depOk(bus1, dayType, dep1, now, fromS1, ts)) continue;
             const arriveAtTs = dep1 + ts.offset;
+            const stayOk1 = bestToS1 !== null && U.depOk(bus1, dayType, dep1, now, fromS1, bestToS1);
 
             for (const dep2 of deps2) {
               const boardAt2 = dep2 + tsOff2;
               if (boardAt2 < arriveAtTs + wMin) continue;
+              if (!U.depOk(bus2, dayType, dep2, now, walkStop2, toS2)) continue;
 
               // Ha erre a dep2-re már van azonos fizikai megállós közvetlen átszállás, a gyalogos felesleges
               const sdKey = `SD|${bus1.id}|${bus1.direction}|${dep1}|${bus2.id}|${bus2.direction}|${dep2}`;
@@ -284,7 +294,7 @@ window.planCityRoutes = function planCityRoutes({
 
               // Skip if staying on bus1 would reach toStop at least as early (same guard as the
               // same-physical-stop transfer loop above — this one was missing it entirely).
-              if (bestToOff1 !== null && dep1 + bestToOff1 <= arriveAt) continue;
+              if (stayOk1 && dep1 + bestToOff1 <= arriveAt) continue;
 
               // Azonos csoporton belül csak a legrövidebb gyalogos marad (toS2.spId is a
               // kulcs része, mert a toStop is többször szerepelhet bus2-n)

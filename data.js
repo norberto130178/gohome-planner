@@ -228,6 +228,78 @@ window.BUS_UTILS = {
     return out.sort((a, b) => a - b);
   },
 
+  // Egy indulás menetrendi jelölésének (pl. "V", "H", "o") JELENTÉSE a blokk
+  // magyarázó szövegeiből (footnotes) kiolvasva:
+  //   satOnly  -- "csak szabadnapokon" (szombat)
+  //   sunOnly  -- "... munkaszüneti napokon" (vasárnap)
+  //   skip     -- "<megálló> érintése/betérés nélkül" -> azt a megállót kihagyja
+  //   endAt    -- "<megálló>ig közlekedik" -> ott véget ér (az első előfordulásnál az indulás után)
+  noteRules(bus, note) {
+    const r = { satOnly: false, sunOnly: false, skip: [], endAt: null };
+    if (!note) return r;
+    const fn = bus.footnotes || {};
+    for (const ch of String(note)) {
+      const raw = fn[ch] || fn[ch.toUpperCase()];
+      if (!raw) continue;
+      const hu = raw.split(" / ")[0].trim();
+      if (/csak szabadnapokon/i.test(hu)) r.satOnly = true;
+      else if (/munkaszüneti napokon/i.test(hu)) r.sunOnly = true;
+      let m;
+      if ((m = hu.match(/^(.+?) (?:érintése|betérés) nélkül/i))) r.skip.push(m[1]);
+      if (!/ között /.test(hu) && (m = hu.match(/^(.+?)ig közlekedik/i))) r.endAt = m[1].trim();
+    }
+    return r;
+  },
+
+  // Egy indulás (busz + naptípus + indulási perc) jelölése, gyorsítótárazva
+  depNote(bus, dayType, dep) {
+    const cache = (this._noteCache = this._noteCache || new WeakMap());
+    let byDt = cache.get(bus);
+    if (!byDt) cache.set(bus, byDt = {});
+    if (!byDt[dayType]) {
+      const m = new Map();
+      for (const [h, arr] of Object.entries(bus.departures[dayType] || {}))
+        for (const x of arr) if (typeof x === "object" && x.n) m.set(Number(h) * 60 + x.t, x.n);
+      byDt[dayType] = m;
+    }
+    return byDt[dayType].get(dep) || null;
+  },
+
+  // Használható-e ez az indulás fromStop -> toStop között (a busz megállóobjektumai) az
+  // adott napon? A jelölés nélküli indulás mindig. `date` nélkül a napot nem vizsgálja.
+  depOk(bus, dayType, dep, date, fromS, toS) {
+    const note = this.depNote(bus, dayType, dep);
+    if (!note) return true;
+    const r = this.noteRules(bus, note);
+    if (date && dayType === "weekend") {
+      const d = date.getDay();
+      if (r.satOnly && d !== 6) return false;
+      if (r.sunOnly && d === 6) return false;
+    }
+    const fi = fromS ? bus.stops.indexOf(fromS) : 0;
+    const ti = toS ? bus.stops.indexOf(toS) : bus.stops.length - 1;
+    if (r.skip.some(n => bus.stops[fi]?.name === n || bus.stops[ti]?.name === n)) return false;
+    if (r.endAt) {
+      const end = bus.stops.findIndex((s, i) => i > 0 && s.name.startsWith(r.endAt));
+      if (end >= 0 && ti > end) return false;
+    }
+    return true;
+  },
+
+  // Indul-e ez a menet a busz `idx`-edik megállójából (nem hagyja ki, és nem ér véget
+  // előtte vagy ott)? A megálló-néző/nyomtatás indulás-listájához.
+  depServesStop(bus, dayType, dep, idx) {
+    const note = this.depNote(bus, dayType, dep);
+    if (!note) return true;
+    const r = this.noteRules(bus, note);
+    if (r.skip.includes(bus.stops[idx]?.name)) return false;
+    if (r.endAt) {
+      const end = bus.stops.findIndex((s, i) => i > 0 && s.name.startsWith(r.endAt));
+      if (end >= 0 && idx >= end) return false;
+    }
+    return true;
+  },
+
   // Egy buszon belül két megálló közötti menetidő (percben)
   travelTime(bus, fromStop, toStop) {
     const a = bus.stops.find((s) => s.name === fromStop);
@@ -539,6 +611,8 @@ window.getCityDeparturesForPlatformLabel = function (label, dayType) {
       for (const raw of arr) {
         const m = typeof raw === "object" ? raw.t : raw;
         const note = typeof raw === "object" ? raw.n : null;
+        // a jelölt menet ebből a megállóból nem indul (pl. V: kihagyja, H: előbb véget ér)
+        if (note && !window.BUS_UTILS.depServesStop(bus, dayType, h * 60 + m, idx)) continue;
         out.push({ mins: h * 60 + m + off, note, bus });
       }
     }
@@ -636,6 +710,8 @@ window.planRoutes = function planRoutes({
             if (localBoardAt < mustBoardBy) continue;
 
             for (const targetStopObj of validTargetStops) {
+              // jelölt menet (pl. V: kihagyja a megállót, H: rövidebb, o/v: csak szombat/vasárnap)
+              if (!U.depOk(bus, dayType, localDep, now, busStopAtTransfer, targetStopObj)) continue;
               const targetOffset = targetStopObj.offset;
               const localArriveHome = localDep + targetOffset;
 
@@ -784,6 +860,7 @@ window.planSchoolRoutes = function planSchoolRoutes({
         const localDeps = U.getDepartures(bus, dayType);
         for (const localDep of localDeps) {
           for (const fromStopObj of validFromStops) {
+          if (!U.depOk(bus, dayType, localDep, now, fromStopObj, busStopAtTransfer)) continue;
           const fromOffset = fromStopObj.offset;
           const boardAt = localDep + fromOffset;
           if (boardAt < earliestBoard) continue;
@@ -900,6 +977,7 @@ window.planSchoolRoutes = function planSchoolRoutes({
           const localDeps = U.getDepartures(bus, dayType);
           for (const localDep of localDeps) {
             for (const fromStopObjWalk of validFromStopsWalk) {
+            if (!U.depOk(bus, dayType, localDep, now, fromStopObjWalk, walkStopObj)) continue;
             const fromOffset = fromStopObjWalk.offset;
             const boardAt = localDep + fromOffset;
             if (boardAt < earliestBoard) continue;

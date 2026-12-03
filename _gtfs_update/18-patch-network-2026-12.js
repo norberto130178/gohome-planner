@@ -118,5 +118,21 @@ addVariant('2', d2in, 'Endrődi Sándor lakótelep ▸ Komakút tér / Pannon Eg
   tail2.slice(k2).map(s => ({ ...s, offset: s.offset - tail2[k2].offset })),
   { K: 'Komakút térig közlekedik / Runs only to "Komakút tér"' });
 
+// Jelölések egységesítése a PDF szerint (2026-12-03): a 8-as Csererdő felől is "V"
+// (eddig "N"), a 6-os Haszkovó felől kisbetűs "o" (mint visszafelé és a 21-esnél); a nem
+// használt magyarázatok (6-os "V", 8-as "A" Iskola utcáig) törölve
+const remark = (b, from, to) => {
+  for (const dt of Object.keys(b.departures)) for (const arr of Object.values(b.departures[dt]))
+    arr.forEach((x, i) => { if (typeof x === 'object' && x.n === from) arr[i] = { ...x, n: to }; });
+};
+const b8out = blocks.find(b => b.id === '8' && b.direction.startsWith('Haszkovó'));
+const b8in = blocks.find(b => b.id === '8' && b.direction.startsWith('Csererdő'));
+b8in.footnotes = { V: b8out.footnotes.V };
+remark(b8in, 'N', 'V');
+delete b8out.footnotes.A;
+const b6out = blocks.find(b => b.id === '6' && b.direction.startsWith('Haszkovó'));
+delete b6out.footnotes.V;
+remark(b6out, 'O', 'o');
+
 serialize(FILE, blocks);
 console.log('Kész:', blocks.length, 'irány-blokk. Következő lépés: node _gtfs_update/19-apply-city-departures.js');

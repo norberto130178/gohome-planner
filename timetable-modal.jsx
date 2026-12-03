@@ -353,7 +353,8 @@ function BusTimetableModal({ busId, onClose, fromStop, isWeekend: isWeekendProp,
       if (!raw) continue;
       const [huText, enText] = raw.split(' / ');
       const text = lang === "hu" ? huText : (enText || huText);
-      const k = ch.toUpperCase();
+      // a jelmagyarázatban ugyanaz a betű álljon, ami az indulás mellett (pl. kisbetűs "o")
+      const k = ch;
       if (!usedFootnotes.some(f => f.k === k && f.text === text)) usedFootnotes.push({ k, text });
     }
   }
